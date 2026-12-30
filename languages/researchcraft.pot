@@ -1,0 +1,1738 @@
+# Copyright (C) 2026 
+# This file is distributed under the same license as the  package.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../build/bard-research/functions.php:60
+msgid "Main menu"
+msgstr ""
+
+#: ../build/bard-research/functions.php:61
+msgid "Footer links"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:231, ../build/bard-research/inc/admin-rename.php:254, ../build/bard-research/inc/admin-rename.php:277, ../build/bard-research/inc/admin-rename.php:366, ../build/bard-research/inc/admin-rename.php:389, ../build/bard-research/inc/admin-settings.php:582, ../build/bard-research/inc/blog.php:411, ../build/bard-research/inc/network.php:220, ../build/bard-research/inc/support.php:115
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:244
+msgid "This version corrects titles of the team and the Institutional Ethical Review Board, and shows the board on the Research page."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:244
+msgid "Update titles and Research page"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:267
+msgid "This version has a page for the Institutional Ethical Review Board. The button adds the page, its seven members and a link under Research & Development in the menu."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:267
+msgid "Add the Ethical Board"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:290
+msgid "Some saved settings or texts still show the earlier email address, phone numbers or social links. The button replaces them with info@bardresearch.org, +880 1722 044253, +36 70 884 5338 and the Academy's Facebook, LinkedIn and YouTube pages."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:290
+msgid "Update the contact details"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:379
+msgid "This version has a new team: Mohammad Fakhrul Islam as Founder and Chairman, Tania Akter as Founder and Secretary General, Md. Rashed as COO and Lead Researcher, and three rows on the About page. Your other content stays as it is."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:379
+msgid "Update the team"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-rename.php:405
+msgid "The saved texts now show the new name."
+msgstr ""
+
+#. translators: %s: number of texts.
+#: ../build/bard-research/inc/admin-rename.php:411
+msgid "Saved texts that still show the earlier name of the website: %s. The button puts the new name in them. Email and web addresses are not changed. Back up the database first: this cannot be undone with a button."
+msgstr ""
+
+#. translators: %s: number of texts.
+#: ../build/bard-research/inc/admin-rename.php:411
+msgid "Put the new name in the saved texts"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:18
+msgid "Header and home"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:20
+msgid "Name beside the logo"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:20
+msgid "Leave both name and tagline empty to show the logo alone. A logo chosen in Appearance > Customize > Site Identity replaces all three."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:21
+msgid "Tagline under the name"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:22
+msgid "Picture for social media"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:22
+msgid "Shown when a page is shared on Facebook, LinkedIn or WhatsApp. Without it, the logo is used."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:23
+msgid "Show the search bar"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:24
+msgid "Word beside the search box"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:24
+msgid "The standard name is read out by screen readers only. Any other word is shown beside the box."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:25
+msgid "Hint inside the search box"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:26, ../build/bard-research/inc/settings.php:293
+msgid "Popular searches"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:26
+msgid "One on each line. The current batch is added first by itself."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:27
+msgid "Scopus: number of documents"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:27
+msgid "From the page of the organization in Scopus. It appears on the Publications page."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:28
+msgid "Scopus: subject areas"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:28
+msgid "One on each line, with the number of documents after a |, for example Energy|6. Empty hides the list."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:29
+msgid "Scopus: development goals"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:29
+msgid "One on each line: the number of the goal, a | and the number of documents, for example 7|11."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:30
+msgid "Scopus: address of the page"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:31
+msgid "Scopus: month of the figures"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:31
+msgid "For example December 2026."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:32
+msgid "Move the carousel by itself"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:32
+msgid "Visitors who ask their device for less motion always see it still."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:33
+msgid "Seconds for each paper in the carousel"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:33
+msgid "Between 2 and 20."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:35
+msgid "Show the reviews"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:37
+msgid "They move one after another and appear once at least one review is published in Reviews. [rc_reviews] shows them inside any page."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:39
+msgid "On the Home and Training pages"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:40
+msgid "On the Home page only"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:41
+msgid "On every page"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:42
+msgid "Nowhere"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:45
+msgid "Show the questions (FAQ) at the bottom of every page"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:49
+msgid "Contact and footer"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:51
+msgid "Heading of the contact section"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:52, ../build/bard-research/inc/settings.php:228
+msgid "Email"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:52
+msgid "Also used by the Apply and Send your CV buttons, and wherever [rc_email] is written."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:53
+msgid "WhatsApp number"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:53
+msgid "With the country code, for example +880 1722 044253. Used wherever [rc_whatsapp] is written."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:54
+msgid "Offices"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:54
+msgid "Add, move or remove offices. An office with nothing filled in is not shown."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:55
+msgid "Social links"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:55
+msgid "Shown as buttons in the contact section and as links in the footer. A WhatsApp link left empty uses the number above."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:56
+msgid "Line at the very bottom"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:56
+msgid "{year} becomes the current year. Leave it empty to hide the line."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:60
+msgid "Registration and My account"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:63
+msgid "My account"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:65
+msgid "The demo shows a sample student, courses and a payment screen. It saves nothing and takes no money. When it is off, the page and its menu item are hidden from visitors."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:67
+msgid "Off"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:68
+msgid "Show the labelled demo"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:72
+msgid "Register buttons, when the current batch has no registration link"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:74
+msgid "With a registration link on the batch (Training batches), the buttons always open that link."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:76
+msgid "Open WhatsApp with a message typed in advance"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:77
+msgid "Open an email"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:78
+msgid "Go to the contact details"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:81
+msgid "Message typed in advance"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:81
+msgid "{batch} becomes the name of the batch."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:85
+msgid "Look and languages"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:88
+msgid "Light or dark on a first visit"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:90
+msgid "A visitor who presses the button keeps their own choice."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:92
+msgid "Light"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:93
+msgid "Dark"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:94
+msgid "Follow the visitor's device"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:97
+msgid "Show the light and dark button"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:98
+msgid "Gold"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:98
+msgid "Behind dark text, for example the Register button on dark panels."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:99
+msgid "Pale teal"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:99
+msgid "Behind dark text, in sections that use this background."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:100
+msgid "Pale indigo"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:100
+msgid "Behind dark text, for example page headers."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:101
+msgid "Indigo"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:101
+msgid "Headings, buttons and the menu bar. Behind white text. Dark mode keeps its own colours."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:103
+msgid "Fonts"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:105
+msgid "Stored on this website: nothing is loaded from other servers. Google Fonts: the visitor's browser contacts Google."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:107
+msgid "Source Serif, Source Sans, Noto Serif Bengali, Anek Bangla, Noto Naskh Arabic and Noto Sans Arabic, stored on this website"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:108
+msgid "Source Serif, Source Sans, Noto Serif Bengali, Anek Bangla, Noto Naskh Arabic and Noto Sans Arabic, from Google Fonts"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:109
+msgid "The fonts of the visitor's device"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:112
+msgid "Languages offered"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:112
+msgid "English is always offered. With no other language, the language button is hidden."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:114
+msgid "Language on a first visit"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:131
+msgid "Page texts"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:133
+msgid "Page not found: heading"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:134
+msgid "Page not found: text"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:135
+msgid "Page not found: button"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:136
+msgid "Heading of the blog"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:137
+msgid "Heading of search results, before the search words"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:138
+msgid "Text when there are no posts"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:141
+msgid "Labels"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:184
+msgid "The email address was not valid, so it was removed."
+msgstr ""
+
+#. translators: 1: colour name, 2: contrast ratio.
+#: ../build/bard-research/inc/admin-settings.php:248
+msgid "%1$s: text on this colour has a contrast of %2$s to 1, below the 4.5 to 1 that many readers need. Choose a lighter or darker shade."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:298, ../build/bard-research/inc/admin-settings.php:298, ../build/bard-research/inc/admin-settings.php:517
+msgid "Bangladesh Academy for Research and Development guide"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:299, ../build/bard-research/inc/admin-settings.php:299, ../build/bard-research/inc/admin-settings.php:452, ../build/bard-research/inc/admin-settings.php:494
+msgid "Bangladesh Academy for Research and Development settings"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:317
+msgid "Choose a picture"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:318
+msgid "Remove this row?"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:352
+msgid "Choose picture"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:352, ../build/bard-research/inc/admin-settings.php:394
+msgid "Remove"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:394
+msgid "Move up"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:394
+msgid "Move down"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:395
+msgid "Add"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:410, ../build/bard-research/inc/settings.php:235
+msgid "Name"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:410
+msgid "Address"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:410
+msgid "Phone"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:410
+msgid "Show the WhatsApp number here"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:438
+msgid "Network"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:438
+msgid "Link"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:438
+msgid "Name shown (optional)"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:438
+msgid "Where"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:477
+msgid "A text field left empty uses the text shown in grey."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:464
+msgid "Words on buttons, small headings and messages. An empty field uses the word shown in grey. After you change a word, add its German, Hungarian, Bangla, French, Arabic, Chinese and Spanish versions in Appearance > Translations; until then it shows in English."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:497
+msgid "Change a text on a page"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:497
+msgid "Pages"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:497
+msgid "open the page, click the text and type. Lines such as [rc_partners] are filled in from the lists below, so leave them where they are. [rc_email] and [rc_whatsapp] show the email and WhatsApp number from the settings."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:498
+msgid "Add a paper"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:498
+msgid "Publications > Add new"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:498
+msgid "paste the DOI, press \"Fill in from DOI\", choose the main subject, then Publish."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:499
+msgid "Change the carousel"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:499
+msgid "It shows every paper. To move one to the front, open it and tick \"Show among the first in the moving carousel\". Speed and moving: "
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:500
+msgid "Journal logos and rankings"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:500
+msgid "Publications > Journals"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:500
+msgid "a change shows on every paper in that journal. Publishers are in"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:500
+msgid "Publications > Publishers"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:501
+msgid "Start a new batch"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:501
+msgid "Training batches"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:501
+msgid "add the batch, fill in its dates and fee in the Details panel below the text, tick \"This is the current batch\" and publish. The home page, Training page and Register buttons follow. A draft changes nothing until it is published. Then check the batch texts on the Home page and in the questions."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:502
+msgid "Registration"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:502
+msgid "Put the link of your form in \"Registration link\" of the current batch. Without it, the Register buttons follow"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:502
+msgid "(WhatsApp by default). The My account demo is switched on or off there too."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:503
+msgid "Publish a job circular"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:503, ../build/bard-research/inc/settings.php:172
+msgid "Jobs and internships"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:503
+msgid "open the position, untick \"Coming soon\", and fill in the details and the deadline. It closes by itself after the deadline."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:504
+msgid "People, partners, events, questions"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:504, ../build/bard-research/inc/settings.php:296
+msgid "People"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:504
+msgid "Partners"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:504
+msgid "Events"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:504
+msgid "Questions (FAQ)"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:504
+msgid "Order sets the position. Move an item to the trash to remove it; empty the trash to delete it for good."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:505
+msgid "Write a blog post"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:505
+msgid "Posts > Add new"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:505
+msgid "write the title and text, choose a topic under Categories and a picture on the right, and fill in the box \"Writer\" below the text. Without a picture, a drawn cover is shown. Texts that guest writers send arrive in your email or WhatsApp; nothing appears on the website until you publish it. Comments wait in"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:505, ../build/bard-research/inc/settings.php:386
+msgid "Comments"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:506
+msgid "Add a review or recommendation"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:506
+msgid "Reviews > Add new"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:506
+msgid "write the person's name in the title, then their designation and their own words, and choose the photo on the right. The reviews move one after another on the Home and Training pages. Where they are shown:"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:507
+msgid "Pictures"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:507
+msgid "Logos and photos are chosen on each item. \"Remove\" also hides the picture that came with the theme. A removed file can still be opened by its address until you delete it in"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:507
+msgid "Media"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:508
+msgid "Name, logo, search bar, questions"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:508
+msgid "A logo picture:"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:508
+msgid "Customize > Site Identity"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:509
+msgid "Email, WhatsApp, offices, social links, bottom line"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:510
+msgid "Dark mode, colours, fonts, languages"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:511
+msgid "Page not found, blog and search texts"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:512
+msgid "Words on buttons and small headings"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:513
+msgid "German, Hungarian, Bangla, French, Arabic, Chinese and Spanish"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:513
+msgid "Appearance > Translations"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:513
+msgid "after you change an English text, add its translations here. Until then that text shows in English."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:514
+msgid "Menus"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:514
+msgid "Appearance > Menus"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:515
+msgid "Who can change what"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:515
+msgid "Editors and Administrators change pages, papers, journals, partners, batches, people, events, jobs and questions. Only Administrators change the settings, translations and menus."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:519
+msgid "The Bangladesh Academy for Research and Development Core plugin is not active, so the lists below are not available."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:554
+msgid "A newer version of the Bangladesh Academy for Research and Development Core plugin comes with this theme. The content stays as it is."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:554
+msgid "Update the plugin"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:567
+msgid "The Bangladesh Academy for Research and Development theme needs the Bangladesh Academy for Research and Development Core plugin."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:567
+msgid "It holds the papers, partners, batches, people, events, jobs and questions, so they stay safe when the theme changes. Until it is active, those lists are empty on the website."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:571
+msgid "Upload bard-research-core.zip in Plugins > Add New > Upload Plugin, then activate it."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:569
+msgid "Activate Bangladesh Academy for Research and Development Core"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:569
+msgid "Install and activate Bangladesh Academy for Research and Development Core"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:589
+msgid "Sorry, you are not allowed to install plugins."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:615
+msgid "Bangladesh Academy for Research and Development Core could not be installed from here. Upload bard-research-core.zip in Plugins > Add New > Upload Plugin, then activate it."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-settings.php:613
+msgid "Bangladesh Academy for Research and Development Core is active."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:13, ../build/bard-research/inc/admin-translations.php:13, ../build/bard-research/inc/admin-translations.php:80
+msgid "Translations"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:70
+msgid "Save"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:71
+msgid "Saved"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:72
+msgid "Try again"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:73
+msgid "Reading the pages…"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:74
+msgid "text"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:75
+msgid "texts"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:76
+msgid ", showing the first 200"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:81
+msgid "Visitors see a text in German, Hungarian, Bangla, French, Arabic, Chinese or Spanish when its translation is here. A text without a translation stays in English. Paper titles, journal names and people's names are not translated."
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:82
+msgid "Find texts without a translation"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:82, ../build/bard-research/inc/admin-translations.php:82
+msgid "Search all translations"
+msgstr ""
+
+#: ../build/bard-research/inc/admin-translations.php:83
+msgid "English"
+msgstr ""
+
+#: ../build/bard-research/inc/blog.php:424
+msgid "This version has a blog where researchers and critics can share their thoughts and news. The button adds the page, its sections, three first posts and a link before Contact in the main menu. It also moves About next to Home."
+msgstr ""
+
+#: ../build/bard-research/inc/blog.php:424
+msgid "Add the blog"
+msgstr ""
+
+#: ../build/bard-research/inc/network.php:233
+msgid "This version has a collaboration network with a map. The button adds the institutions, a section on the Research page and on the home page, and a link in the menu. Projects & Collaboration moves under Research & Development."
+msgstr ""
+
+#: ../build/bard-research/inc/network.php:233
+msgid "Add the collaboration network"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:449
+msgid "Indigo, circles"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:450
+msgid "Pale teal, circular arrows"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:451
+msgid "Pale indigo, truck and network"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:452
+msgid "Dark, rising bars"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:453
+msgid "Pale gold, stacked stones"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:454
+msgid "Teal, wind turbines"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:455
+msgid "Pale blue, sun and waves"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:456
+msgid "Violet, hexagons"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:457
+msgid "Pale rose, people"
+msgstr ""
+
+#: ../build/bard-research/inc/render.php:458
+msgid "Pale green, open book"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:23
+msgid "What are you looking for?"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:25
+msgid "Ask about a course or a joint project"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:72
+msgid "Hello Bangladesh Academy for Research and Development, I would like to register for {batch}."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:91
+msgid "This page is not here"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:92
+msgid "The address may have changed. The home page links to everything on the site."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:93
+msgid "Go to the home page"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:94, ../build/bard-research/inc/settings.php:176
+msgid "Blog"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:95
+msgid "Results for"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:96
+msgid "Nothing has been published here yet."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:168
+msgid "Header and search"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:169, ../build/bard-research/inc/settings.php:297
+msgid "Publications"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:170
+msgid "Partners and people"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:171, ../build/bard-research/inc/settings.php:384
+msgid "Training"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:173
+msgid "Questions"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:174
+msgid "Other"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:175
+msgid "Support the Academy"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:178
+msgid "Skip to content"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:179
+msgid "Menu"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:180
+msgid "Main"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:181
+msgid "See the board"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:182
+msgid "papers on this website"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:183
+msgid "training batches"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:184
+msgid "institutions in our network"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:185, ../build/bard-research/inc/settings.php:272
+msgid "countries"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:186
+msgid "What would you like to support?"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:187
+msgid "How would you like to help?"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:188
+msgid "Urgent research"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:189
+msgid "Training for young talent"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:190
+msgid "Internship programs"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:191
+msgid "Mentors from leading institutions"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:192
+msgid "Research workshops"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:193
+msgid "Seminars"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:194
+msgid "Conferences"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:195
+msgid "Travel grants"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:196
+msgid "Where it is needed most"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:197
+msgid "Give once"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:198
+msgid "Give every month"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:199
+msgid "Sponsor one person"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:200
+msgid "Fund a study"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:201
+msgid "Give your time"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:202
+msgid "Give equipment or data"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:203
+msgid "Arrange an event with us"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:204
+msgid "Your name (optional)"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:205
+msgid "Amount and currency (optional)"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:206
+msgid "Message, for example a study you suggest (optional)"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:207
+msgid "Write the email"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:208
+msgid "Send on WhatsApp"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:209
+msgid "The button opens your own email or WhatsApp with the message ready. Nothing is sent until you send it."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:210
+msgid "We never ask for card or bank details on this website."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:211
+msgid "I would like to support the Academy"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:212
+msgid "All posts"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:213
+msgid "Sections of the blog"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:214
+msgid "min read"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:215
+msgid "All sections"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:216
+msgid "Write for this section"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:217
+msgid "Nobody has written here yet. Yours could be the first post."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:218
+msgid "Which section is it for?"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:219
+msgid "Your name"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:220
+msgid "Your position and institution"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:221
+msgid "Title of your piece"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:222
+msgid "A summary, or the full text"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:223
+msgid "The button opens your own email or WhatsApp with the message ready. You can attach your text and a photo to the email."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:224
+msgid "I would like to write for your blog"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:225
+msgid "Write for our blog"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:226
+msgid "The views in this post are those of the writer, not of the Academy."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:227
+msgid "Share"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:229
+msgid "More from the blog"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:230
+msgid "Newer posts"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:231
+msgid "Older posts"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:232
+msgid "Share your thoughts"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:233
+msgid "Your email address is not shown. Your first comment appears after we have read it."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:234
+msgid "Comment"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:236
+msgid "Post the comment"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:237
+msgid "Arrange by"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:238
+msgid "Year"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:239
+msgid "Sustainable Development Goal"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:240
+msgid "All years"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:241
+msgid "All goals"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:242
+msgid "Papers per year"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:243
+msgid "UN Sustainable Development Goals"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:244
+msgid "Our papers relate to these goals. Choose a goal to see its papers."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:245
+msgid "We chose the goals of each paper from its topic. They are not a rating by the United Nations."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:246
+msgid "University"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:247
+msgid "Author"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:248, ../build/bard-research/inc/settings.php:277
+msgid "Country"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:249
+msgid "The Academy in Scopus"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:250
+msgid "What Scopus lists under the name of the Academy."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:251
+msgid "documents"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:252
+msgid "document"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:253
+msgid "Subject areas"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:254
+msgid "A document can belong to several subject areas and goals. Scopus assigns them. The list of papers on this page has the same documents, but we chose their goals ourselves, so the numbers can differ."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:255
+msgid "See the page in Scopus"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:256
+msgid "Scopus organization ID"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:257
+msgid "The icons are from the United Nations. The United Nations has not approved this website, and it does not reflect their views."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:258
+msgid "Publisher"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:259
+msgid "All publishers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:260
+msgid "Other publishers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:261
+msgid "All universities"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:262
+msgid "All authors"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:263, ../build/bard-research/inc/settings.php:276
+msgid "All countries"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:264
+msgid "Show all"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:265
+msgid "paper"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:266
+msgid "papers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:267
+msgid "Choose one to see its papers. A joint paper is counted for everyone who took part."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:268
+msgid "Universities and countries are those given for the authors in the records of the paper. An author may work elsewhere now."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:269
+msgid "No date"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:270
+msgid "institutions"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:271
+msgid "institution"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:273
+msgid "joint papers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:274
+msgid "joint paper"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:275
+msgid "Choose a country on the map or in the list below. A larger dot means more institutions."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:278
+msgid "Sort by"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:279
+msgid "Most joint papers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:280
+msgid "Name A to Z"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:281
+msgid "Show all institutions"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:282
+msgid "See the full network"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:283
+msgid "World map of the collaborating institutions"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:284
+msgid "Our office"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:285
+msgid "Joint papers as counted in Scopus, December 2026. One paper can belong to several institutions."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:286
+msgid "Show the pages under this one"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:287
+msgid "Switch to dark mode"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:288
+msgid "Switch to light mode"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:289
+msgid "Language"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:290
+msgid "Search this website"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:291
+msgid "Clear search"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:292
+msgid "Search"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:294
+msgid "No exact match. These are the closest results."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:295
+msgid "On this website"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:298
+msgid "See all matching papers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:299
+msgid "Nothing found for this search."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:300
+msgid "Try a shorter word, or ask us directly:"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:301
+msgid "results"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:302
+msgid "Latest publications"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:303
+msgid "Search title, author, university, country, journal or publisher"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:304
+msgid "Subject"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:305
+msgid "All subjects"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:306
+msgid "Other papers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:307
+msgid "No papers match. Try a shorter search or choose all subjects."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:308
+msgid "Published by"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:309
+msgid "Journal rankings"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:315
+msgid "2025 Journal Impact Factor"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:316
+msgid "Featured papers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:317
+msgid "Previous paper"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:318
+msgid "Next paper"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:319
+msgid "Pause rotation"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:320
+msgid "Start rotation"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:321
+msgid "Show"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:322
+msgid "Read"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:323
+msgid "Reviews and recommendations"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:324
+msgid "Previous review"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:325
+msgid "Next review"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:326
+msgid "Local partners"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:327
+msgid "International partners"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:328
+msgid "Where our aims meet"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:329
+msgid "What we do together"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:330
+msgid "Agreement letter"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:331
+msgid "Open the agreement letter"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:332
+msgid "View the letter"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:333
+msgid "Joint publications"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:334
+msgid "None yet. Papers will be added here when they are published."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:335
+msgid "Show more papers"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:336
+msgid "Close"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:337
+msgid "Register for"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:338
+msgid "starts"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:339
+msgid "begins"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:340
+msgid "Completion"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:341
+msgid "Completion and certificate"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:342
+msgid "classes"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:343
+msgid "classes (projected)"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:344
+msgid "Live online"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:345
+msgid ", live online"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:346
+msgid "Place"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:347
+msgid "Certificate"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:348
+msgid "on completion"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:349
+msgid "completion and certificate"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:350
+msgid "completion"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:351
+msgid "Course fee"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:352
+msgid "course fee"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:353
+msgid "See the programme"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:354
+msgid "Batch"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:355
+msgid "timeline"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:356
+msgid "Programme begins"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:357
+msgid "Training period"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:358
+msgid "Job"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:359
+msgid "Internship"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:360
+msgid "Coming soon"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:361
+msgid "Open"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:362
+msgid "Closed"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:363
+msgid "What you will do"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:364
+msgid "What we ask for"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:365
+msgid "Type"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:366
+msgid "Location"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:367
+msgid "Hours"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:368
+msgid "Deadline"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:369
+msgid "To be announced"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:370
+msgid "Applications for this position are closed."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:371
+msgid "Apply by email"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:372
+msgid "Application:"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:373
+msgid "Type of position"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:374
+msgid "All"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:375
+msgid "Jobs"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:376
+msgid "Internships"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:377
+msgid "No position is open right now. Circulars for the positions below will be published here soon."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:378
+msgid "No position is open right now. New circulars will appear here."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:379
+msgid "Frequently asked questions"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:380
+msgid "Choose a subject, then a question."
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:381
+msgid "Question subject"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:382
+msgid "Our organization"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:383
+msgid "Services"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:385
+msgid "Research"
+msgstr ""
+
+#: ../build/bard-research/inc/settings.php:454
+msgid "Other link"
+msgstr ""
+
+#: ../build/bard-research/inc/setup.php:248
+msgid "Edit"
+msgstr ""
+
+#: ../build/bard-research/inc/setup.php:252
+msgid "These pages of your earlier website moved to a new address, because the new pages use the old one. They are still public. When you do not need them any more, set them to draft or delete them."
+msgstr ""
+
+#: ../build/bard-research/inc/setup.php:744
+msgid "The Bangladesh Academy for Research and Development pages, papers and menus are ready."
+msgstr ""
+
+#: ../build/bard-research/inc/setup.php:744
+msgid "Open the guide"
+msgstr ""
+
+#: ../build/bard-research/inc/setup.php:742
+msgid "The Bangladesh Academy for Research and Development starter content is not complete yet."
+msgstr ""
+
+#: ../build/bard-research/inc/setup.php:742
+msgid "Finish the setup"
+msgstr ""
+
+#: ../build/bard-research/inc/support.php:128
+msgid "This version has a page where people can support the Academy. The button adds the page and a link at the end of the main menu."
+msgstr ""
+
+#: ../build/bard-research/inc/support.php:128
+msgid "Add the support page"
+msgstr ""
+
+#: ../build/bard-research/templates/sections.php:3
+msgid "Bangladesh Academy for Research and Development sections (full width)"
+msgstr ""
+

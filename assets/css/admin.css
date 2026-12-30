@@ -1,0 +1,8 @@
+.rc-settings .form-table th{width:260px}.rc-settings h2{margin:18px 0 0}.rc-inline{display:inline-block;margin:0 18px 6px 0}
+.rc-pick{display:block}.rc-pick img{display:block;max-width:200px;max-height:130px;margin:0 0 8px;border:1px solid #c3c4c7}.rc-pick img[hidden]{display:none}
+.rc-row-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 16px;align-items:end;padding:12px 14px;margin:0 0 10px;border:1px solid #c3c4c7;background:#fff;max-width:900px}
+.rc-row-box label{display:flex;flex-direction:column;gap:4px;font-weight:600}.rc-row-box label.rc-inline{flex-direction:row;align-items:center;font-weight:400}
+.rc-row-box input[type=text],.rc-row-box input[type=url],.rc-row-box textarea,.rc-row-box select{width:100%;font-weight:400}
+.rc-tools{grid-column:1/-1;display:flex;gap:6px;align-items:center}.rc-tools .rc-del{margin-left:auto}
+.rc-guide{max-width:900px;margin-top:16px}.rc-guide .rc-g1{width:250px}
+.rct td{vertical-align:top}.rct textarea{width:100%;min-height:70px}.rct .en{width:28%;font-weight:600}.rct .s{width:90px}

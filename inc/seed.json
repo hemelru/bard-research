@@ -1,0 +1,2201 @@
+{
+ "subjects": [
+  "Business, Management and Economics",
+  "Supply Chain Management, Industrial Engineering and Operations Management",
+  "Engineering Management, Energy Engineering and Energy Conversion",
+  "Renewable Energy, Environmental Economics and Sustainable Energy Systems",
+  "Environmental Engineering, Circular Economy, Sustainable Development and Agricultural Economics",
+  "Artificial Intelligence, Robotics, Information Technology and AI-Driven Technological Innovation",
+  "Business Analytics, Data Science, Financial Technology (FinTech) and Digital Transformation",
+  "Education, Entrepreneurship and Innovation",
+  "Public Health and Health Systems Management",
+  "Law, Governance and Regulatory Studies"
+ ],
+ "publishers": {
+  "w": {
+   "name": "Wiley",
+   "colour": "#000",
+   "text": "#fff",
+   "file": "publishers/w.png"
+  },
+  "els": {
+   "name": "Elsevier",
+   "colour": "#f76400",
+   "text": "#24121c",
+   "file": "publishers/els.png"
+  },
+  "sn": {
+   "name": "Springer Nature",
+   "colour": "#01324b",
+   "text": "#fff",
+   "file": "publishers/sn.png"
+  },
+  "tf": {
+   "name": "Taylor & Francis",
+   "colour": "#10147e",
+   "text": "#fff",
+   "file": "publishers/tf.png"
+  },
+  "ital": {
+   "name": "Ital Publication",
+   "colour": "#00007d",
+   "text": "#fff",
+   "file": ""
+  },
+  "unn": {
+   "name": "University of Nigeria, Nsukka",
+   "colour": "#0b5d3b",
+   "text": "#fff",
+   "file": ""
+  }
+ },
+ "journals": {
+  "Business Strategy and the Environment": {
+   "publisher": "w",
+   "file": "journals/business-strategy-and-the-environment.jpg",
+   "colour": "#b5d2c6",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "3",
+   "abdc": "A",
+   "wos": "SSCI",
+   "impact": "13.2",
+   "cover": "covers/business-strategy-and-the-environment.jpg"
+  },
+  "Global Journal of Flexible Systems Management": {
+   "publisher": "sn",
+   "file": "journals/global-journal-of-flexible-systems-management.jpg",
+   "colour": "#1264b0",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "2",
+   "abdc": "A",
+   "wos": "",
+   "impact": "",
+   "cover": "covers/global-journal-of-flexible-systems-management.jpg"
+  },
+  "International Journal of Energy Research": {
+   "publisher": "w",
+   "file": "journals/international-journal-of-energy-research.jpg",
+   "colour": "#0c0821",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "SCIE",
+   "impact": "",
+   "cover": "covers/international-journal-of-energy-research.jpg"
+  },
+  "Sustainable Development": {
+   "publisher": "w",
+   "file": "journals/sustainable-development.jpg",
+   "colour": "#d1dae4",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "C",
+   "wos": "SSCI",
+   "impact": "9.3",
+   "cover": "covers/sustainable-development.jpg"
+  },
+  "Energy Sources, Part B": {
+   "publisher": "tf",
+   "file": "journals/energy-sources-part-b.jpg",
+   "colour": "#ffffff",
+   "full": 1,
+   "scopus": "Q2",
+   "ajg": "",
+   "abdc": "C",
+   "wos": "SCIE",
+   "impact": "",
+   "cover": "covers/energy-sources-part-b.jpg"
+  },
+  "Journal of Innovation & Knowledge": {
+   "publisher": "els",
+   "file": "journals/journal-of-innovation-knowledge.jpg",
+   "colour": "#ffffff",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "1",
+   "abdc": "C",
+   "wos": "SSCI",
+   "impact": "14.0",
+   "cover": "covers/journal-of-innovation-knowledge.jpg"
+  },
+  "Sustainable Futures": {
+   "publisher": "els",
+   "file": "journals/sustainable-futures.jpg",
+   "colour": "#ffffff",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "1",
+   "abdc": "C",
+   "wos": "ESCI",
+   "impact": "6.7",
+   "cover": "covers/sustainable-futures.jpg"
+  },
+  "Circular Economy and Sustainability": {
+   "publisher": "sn",
+   "file": "journals/circular-economy-and-sustainability.jpg",
+   "colour": "#bbd053",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "",
+   "impact": "",
+   "cover": "covers/circular-economy-and-sustainability.jpg"
+  },
+  "Emerging Science Journal": {
+   "publisher": "ital",
+   "file": "journals/emerging-science-journal.png",
+   "colour": "",
+   "full": 0,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "",
+   "impact": "",
+   "cover": "covers/emerging-science-journal.jpg"
+  },
+  "Journal of Human, Earth, and Future": {
+   "publisher": "ital",
+   "file": "journals/journal-of-human-earth-and-future.png",
+   "colour": "",
+   "full": 0,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "",
+   "impact": "",
+   "cover": "covers/journal-of-human-earth-and-future.jpg"
+  },
+  "Discover Psychology": {
+   "publisher": "sn",
+   "file": "journals/discover-psychology.jpg",
+   "colour": "#043864",
+   "full": 1,
+   "scopus": "Q3",
+   "ajg": "",
+   "abdc": "",
+   "wos": "ESCI",
+   "impact": "",
+   "cover": "covers/discover-psychology.jpg"
+  },
+  "Environmental and Sustainability Indicators": {
+   "publisher": "els",
+   "file": "journals/environmental-and-sustainability-indicators.jpg",
+   "colour": "#feeadd",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "ESCI",
+   "impact": "5.5",
+   "cover": "covers/environmental-and-sustainability-indicators.jpg"
+  },
+  "Sexuality, Gender & Policy": {
+   "publisher": "w",
+   "file": "journals/sexuality-gender-policy.jpg",
+   "colour": "#323832",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "",
+   "impact": "",
+   "cover": "covers/sexuality-gender-policy.jpg"
+  },
+  "Resources, Conservation & Recycling Advances": {
+   "publisher": "els",
+   "file": "journals/resources-conservation-recycling-advances.jpg",
+   "colour": "#09130e",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "ESCI",
+   "impact": "8.3",
+   "cover": "covers/resources-conservation-recycling-advances.jpg"
+  },
+  "Green Technologies and Sustainability": {
+   "publisher": "els",
+   "file": "journals/green-technologies-and-sustainability.jpg",
+   "colour": "#0e7429",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "ESCI",
+   "impact": "12.2",
+   "cover": "covers/green-technologies-and-sustainability.jpg"
+  },
+  "Cleaner Logistics and Supply Chain": {
+   "publisher": "els",
+   "file": "journals/cleaner-logistics-and-supply-chain.jpg",
+   "colour": "#def1ff",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "B",
+   "wos": "ESCI",
+   "impact": "6.6",
+   "cover": "covers/cleaner-logistics-and-supply-chain.jpg"
+  },
+  "Journal of Open Innovation: Technology, Market, and Complexity": {
+   "publisher": "els",
+   "file": "journals/journal-of-open-innovation-technology-market-and-complexity.jpg",
+   "colour": "#a0b628",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "",
+   "impact": "",
+   "cover": "covers/journal-of-open-innovation-technology-market-and-complexity.jpg"
+  },
+  "Energy Conversion and Management: X": {
+   "publisher": "els",
+   "file": "journals/energy-conversion-and-management-x.jpg",
+   "colour": "#000000",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "",
+   "abdc": "",
+   "wos": "ESCI",
+   "impact": "8.8",
+   "cover": "covers/energy-conversion-and-management-x.jpg"
+  },
+  "International Review of Economics & Finance": {
+   "publisher": "els",
+   "file": "journals/international-review-of-economics-finance.jpg",
+   "colour": "#ffffff",
+   "full": 1,
+   "scopus": "Q1",
+   "ajg": "2",
+   "abdc": "A",
+   "wos": "SSCI",
+   "impact": "7.6",
+   "cover": "covers/international-review-of-economics-finance.jpg"
+  },
+  "Ianna Journal of Interdisciplinary Studies": {
+   "publisher": "unn",
+   "file": "journals/ianna-journal-of-interdisciplinary-studies.jpg",
+   "colour": "",
+   "full": 0,
+   "scopus": "Q2",
+   "ajg": "",
+   "abdc": "",
+   "wos": "",
+   "impact": "",
+   "cover": "covers/ianna-journal-of-interdisciplinary-studies.jpg"
+  }
+ },
+ "papers": [
+  {
+   "home": 1,
+   "doi": "10.1002/bse.70748",
+   "title": "Innovation Pathways to Carbon Efficiency: Disentangling the Effects of AI, R&D, and Clean Energy Blessings on U.S. Environmental Sustainability",
+   "journal": "Business Strategy and the Environment",
+   "date": "2026-03-20",
+   "subjects": [
+    4,
+    6
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "pos": 1,
+   "cover": "Innovation Pathways to Carbon Efficiency",
+   "art": 1,
+   "sdg": "7 9 13",
+   "authors": "Md Zubair Ahmad\nJewel Rana\nMohammad Fakhrul Islam\nMd Nazmul Islam Jihad\nMd. Rashed\nMd. Kamal Uddin",
+   "unis": "Bangladesh Academy for Research and Development|bd\nInternational American University|us\nSzéchenyi István University|hu\nInternational University of Business Agriculture and Technology|bd\nUniversity of Liberal Arts Bangladesh|bd"
+  },
+  {
+   "home": 1,
+   "doi": "10.1007/s40171-025-00469-5",
+   "title": "Strategizing for Sustainability: Examining the Dynamic Interplay of the Circular Economy, Green Technology Innovation, and Green Performance",
+   "journal": "Global Journal of Flexible Systems Management",
+   "date": "2025-10-27",
+   "subjects": [
+    5,
+    1
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "pos": 2,
+   "cover": "Strategizing for Sustainability",
+   "art": 2,
+   "sdg": "9 12",
+   "authors": "Mohammad Fakhrul Islam\nMohammad Imran Hossain\nMd. Rashed\nMd. Naeemur Rahman\nMohammad Imtiaz Hossain\nMd. Faisal-E-Alam",
+   "unis": "Hungarian University of Agriculture and Life Sciences|hu\nDaffodil International University|bd\nSzéchenyi István University|hu\nUniversity of Liberal Arts Bangladesh|bd\nInternational University of Business Agriculture and Technology|bd\nUniversity of Dhaka|bd\nSunway University|my\nBegum Rokeya University|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 1,
+   "doi": "10.1155/er/7100840",
+   "title": "Why the United States Lags in Renewable Energy: New State-Level Evidence on Energy Transition and Carbon Spillovers",
+   "journal": "International Journal of Energy Research",
+   "date": "2026-01",
+   "subjects": [
+    4,
+    3
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "7 13",
+   "authors": "Md. Rashed\nMd. Naeemur Rahman\nMd. Kamal Uddin\nA. K. M. Mohsin\nMohammad Fakhrul Islam\nLászló Vasa",
+   "unis": "International University of Business Agriculture and Technology|bd\nSzéchenyi István University|hu\nDaffodil International University|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 1,
+   "doi": "10.1002/sd.71590",
+   "title": "How Does Green and AI-Related Innovation Activity Influence Ecological Decoupling in the U.S.? Evidence From Aggregate and Industry-Adjusted Measures",
+   "journal": "Sustainable Development",
+   "date": "2026-09-02",
+   "subjects": [
+    6,
+    5
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "9 12 13",
+   "authors": "Md. Rashed\nMd. Kamal Uddin\nMd. Naeemur Rahman\nMohammad Fakhrul Islam\nA. K. M. Mohsin\nMd. Faisal-E-Alam",
+   "unis": "Bangladesh Academy for Research and Development|bd\nSzéchenyi István University|hu\nUniversity of Liberal Arts Bangladesh|bd\nHungarian University of Agriculture and Life Sciences|hu\nInternational University of Business Agriculture and Technology|bd\nUniversity of Applied Sciences Upper Austria|at\nSupply Chain Intelligence Institute Austria|at\nBegum Rokeya University|bd"
+  },
+  {
+   "home": 1,
+   "doi": "10.1080/15567249.2026.2685043",
+   "title": "Toward a circular U.S. economy: Green and artificial intelligence innovation, renewable energy, and domestic material consumption",
+   "journal": "Energy Sources, Part B",
+   "date": "2026-06-07",
+   "subjects": [
+    5,
+    4,
+    6
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "7 9 12",
+   "authors": "Nur Mohammad Ali\nMd Emon Ahmed\nMohammad Fakhrul Islam\nClapher Ankur Gomes\nMohammad Saiyedul Islam",
+   "unis": "Bangladesh Academy for Research and Development|bd\nLamar University|us\nBaruch College|us\nThe City University of New York|us\nSzéchenyi István University|hu\nInternational University of Business Agriculture and Technology|bd\nWashington University of Science and Technology|us\nSanming University|cn"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.jik.2026.101015",
+   "title": "Sustainable green practices and knowledge in manufacturing organisations: Hybrid methods from a green dynamic capability approach",
+   "journal": "Journal of Innovation & Knowledge",
+   "date": "2026-09",
+   "subjects": [
+    2,
+    5
+   ],
+   "partners": [
+    "iubat",
+    "bard"
+   ],
+   "sdg": "9 12",
+   "authors": "Md. Rashed\nMohammad Imtiaz Hossain\nTania Akter\nMd. Ashraf Ali\nMd. Fajle Rabbi\nMohammad Abdullah Al Mamun",
+   "unis": "International University of Business Agriculture and Technology|bd\nSunway University|my\nHungarian University of Agriculture and Life Sciences|hu\nDaffodil International University|bd\nSonargaon University|bd\nUniversiti Putra Malaysia|my\nGreen University of Bangladesh|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.sftr.2026.102056",
+   "title": "From innovation to sustainability: Unravelling AI-driven solutions in the U.S.'s ecologically sustainable practices",
+   "journal": "Sustainable Futures",
+   "date": "2026-12",
+   "subjects": [
+    6,
+    5
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "9 13",
+   "authors": "Ratul Talukdar\nAhanaf Faiaz Mozumder\nTania Akter\nJewel Rana\nSabikun Nahar Khanshur\nMd. Rashed\nMd. Kamal Uddin",
+   "unis": "International American University|us\nSzéchenyi István University|hu\nInternational University of Business Agriculture and Technology|bd\nUniversity of Liberal Arts Bangladesh|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1007/s43615-026-01115-7",
+   "title": "Smart Innovations and Sustainability in EU Waste Material Trading: Evidence of Quantile Decomposition in EU Circular Economy Transitions",
+   "journal": "Circular Economy and Sustainability",
+   "date": "2026-08",
+   "subjects": [
+    5
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "12",
+   "authors": "Eszter Lukács\nPéter Németh\nMd. Rashed\nMohammad Fakhrul Islam",
+   "unis": "Széchenyi István University|hu\nInternational University of Business Agriculture and Technology|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.28991/hef-2026-07-02-01",
+   "title": "Innovation Allocation Dilemma: AI, R&D, and Policy Effects on U.S. Renewable Electricity",
+   "journal": "Journal of Human, Earth, and Future",
+   "date": "2026-06-01",
+   "subjects": [
+    3,
+    4,
+    6
+   ],
+   "partners": [
+    "bard",
+    "sze"
+   ],
+   "sdg": "7 9 13",
+   "authors": "Md Emon Ahmed\nClapher Ankur Gomes\nMohammad Fakhrul Islam\nClinton Anthony Heaven Gomes\nMd Zahid Hasan\nJózsef Poór",
+   "unis": "Baruch College|us\nThe City University of New York|us\nWashington University of Science and Technology|us\nSzéchenyi István University|hu\nFulton-Montgomery Community College|us\nHungarian University of Agriculture and Life Sciences|hu\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1007/s44202-026-00778-5",
+   "title": "Sustainable practices and resource reconfiguration drive firm performance insights from PLS-SEM and fsQCA",
+   "journal": "Discover Psychology",
+   "date": "2026-06-20",
+   "subjects": [
+    1,
+    5
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "9 12",
+   "authors": "Ali Shojaee\nMd. Rashed\nMohammad Fakhrul Islam\nLászló Vasa",
+   "unis": "Széchenyi István University|hu\nInternational University of Business Agriculture and Technology|bd\nHungarian University of Agriculture and Life Sciences|hu\nVytautas Magnus University|lt\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1002/sgp2.70031",
+   "title": "The Relationship Between Socioeconomic Status and Productivity of Female Garment Workers of Bangladesh: Mediating Role of Job Satisfaction and Job Engagement",
+   "journal": "Sexuality, Gender & Policy",
+   "date": "2026",
+   "subjects": [
+    1
+   ],
+   "partners": [
+    "iubat",
+    "bard"
+   ],
+   "sdg": "5 8",
+   "authors": "Abdullah Al Masud\nK. M. Zahidul Islam\nMohammad Fakhrul Islam\nNaznin Sultana Chaity\nParul Akhter\nPapri Mandal\nTania Akter",
+   "unis": "Bangladesh Academy for Research and Development|bd\nUniversity of Victoria|ca\nUniversity of Barishal|bd\nJahangirnagar University|bd\nHungarian University of Agriculture and Life Sciences|hu\nInternational University of Business Agriculture and Technology|bd\nAhsanullah University of Science and Technology|bd\nDaffodil International University|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.sftr.2025.101327",
+   "title": "Building organizational resilience in emerging economies: Strategic insights from Bangladesh",
+   "journal": "Sustainable Futures",
+   "date": "2025-12",
+   "subjects": [
+    1
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "8 9",
+   "authors": "Md. Rashed\nMd. Kamal Uddin\nMohammad Fakhrul Islam\nA. K. M. Mohsin\nSiddiqur Rahman\nSubrata Kumar\nJewel Rana",
+   "unis": "International University of Business Agriculture and Technology|bd\nUniversity of Liberal Arts Bangladesh|bd\nHungarian University of Agriculture and Life Sciences|hu\nStamford University Bangladesh|bd\nSzéchenyi István University|hu\nDaffodil International University|bd\nUniversity of Applied Sciences Upper Austria|at\nSupply Chain Intelligence Institute Austria|at\nCentral Women's University|bd\nInternational American University|us\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.rcradv.2026.200358",
+   "title": "Rethinking sustainable growth: technological and supply chain drivers of the U.S. production-based ecological footprint",
+   "journal": "Resources, Conservation & Recycling Advances",
+   "date": "2026-09",
+   "subjects": [
+    2,
+    5
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "9 12",
+   "authors": "Arafat Hossain\nKazi Md Shahadat Hossain\nMohammad Fakhrul Islam\nMd Ekramul Hoque\nWalton Wider",
+   "unis": "International American University|us\nCentral Michigan University|us\nInternational University of Business Agriculture and Technology|bd\nSzéchenyi István University|hu\nTrine University|us\nINTI International University|my\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.grets.2025.100305",
+   "title": "Sustainability catalysts and green growth: Triangulating evidence from EU countries using panel data, MMQR, and CCEMG",
+   "journal": "Green Technologies and Sustainability",
+   "date": "2026-04",
+   "subjects": [
+    5,
+    4
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "8 13",
+   "authors": "Md. Rashed\nYasmin Jamadar\nMohammad Shahadat Hossen\nMohammad Fakhrul Islam\nOli Ahad Thakur\nMd. Kamal Uddin",
+   "unis": "International University of Business Agriculture and Technology|bd\nMonash University Malaysia|my\nUniversiti Sultan Zainal Abidin|my\nSzéchenyi István University|hu\nSoutheast University|bd\nUniversity of Liberal Arts Bangladesh|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.sftr.2025.101236",
+   "title": "Innovative configurations for organizational resilience: Bridging the proactive and reactive capability in volatile environments",
+   "journal": "Sustainable Futures",
+   "date": "2025-12",
+   "subjects": [
+    1
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "8 9",
+   "authors": "Ali Shojaee\nMd. Rashed\nMohammad Fakhrul Islam\nLászló Vasa",
+   "unis": "Széchenyi István University|hu\nInternational University of Business Agriculture and Technology|bd\nHungarian University of Agriculture and Life Sciences|hu\nStamford University Bangladesh|bd\nVytautas Magnus University|lt\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.28991/esj-2026-010-04-028",
+   "title": "Drivers of Students' Intentions to Seek Sustainable Employers: A Contextual Perspective",
+   "journal": "Emerging Science Journal",
+   "date": "2026-08-01",
+   "subjects": [
+    8,
+    1
+   ],
+   "partners": [
+    "bard",
+    "sze"
+   ],
+   "sdg": "4 8",
+   "authors": "Abdullah Al Masud\nTania Akter\nCharles Sovon Baroi\nMd. Sohel Chowdhury\nMd. Alamgir Mollah\nMohammed Jaboob\nMohammad Fakhrul Islam",
+   "unis": "University of Victoria|ca\nUniversity of Barishal|bd\nSzéchenyi István University|hu\nDhofar University|om\nStamford University Bangladesh|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.ecmx.2026.102119",
+   "title": "Technology diffusion, renewable energy consumption, and supply chain digitalization as long-run determinants of industrial value creation in the United States: An ARDL-based analysis",
+   "journal": "Energy Conversion and Management: X",
+   "date": "2026-09",
+   "subjects": [
+    3,
+    4,
+    2
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "7 9",
+   "authors": "Arafat Hossain\nMd Mehedi Hasan\nMohammad Imran Hossain\nRiad Hossain\nMohammad Fakhrul Islam",
+   "unis": "International American University|us\nTrine University|us\nUniversity of Liberal Arts Bangladesh|bd\nCentral Michigan University|us\nInternational University of Business Agriculture and Technology|bd\nSzéchenyi István University|hu\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.iref.2026.105667",
+   "title": "From industrial upgrading to smart emissions efficiency: Industry 4.0 determinants of carbon intensity in the U.S.",
+   "journal": "International Review of Economics & Finance",
+   "date": "2026-10",
+   "subjects": [
+    4,
+    6
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "pos": 3,
+   "cover": "From Industrial Upgrading to Smart Emissions Efficiency",
+   "art": 4,
+   "sdg": "9 13",
+   "authors": "Mohammad Saiyedul Islam\nGong Zheng\nMohammad Fakhrul Islam\nFaqeer Muhammad\nSadia Rahman",
+   "unis": "Sanming University|cn\nGuangxi University|cn\nInternational University of Business Agriculture and Technology|bd\nSzéchenyi István University|hu\nKarakoram International University|pk\nEast West University|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.indic.2026.101430",
+   "title": "From resource curse to green recovery: Evidence on long-run sustainability and industry in the United States",
+   "journal": "Environmental and Sustainability Indicators",
+   "date": "2026-09",
+   "subjects": [
+    4,
+    5
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "8 12",
+   "authors": "Mohammad Fakhrul Islam\nMohtasim Wasif\nArafat Hossain\nMd Sohanur Rahman Sourav\nMohammad Saiyedul Islam",
+   "unis": "International University of Business Agriculture and Technology|bd\nSzéchenyi István University|hu\nCentral Michigan University|us\nInternational American University|us\nSanming University|cn\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.joitmc.2026.100845",
+   "title": "Green entrepreneurship as a catalyst for circular economy transformation: A configurational perspective from an emerging economy",
+   "journal": "Journal of Open Innovation: Technology, Market, and Complexity",
+   "date": "2026-09",
+   "subjects": [
+    8,
+    5
+   ],
+   "partners": [
+    "iubat",
+    "bard",
+    "sze"
+   ],
+   "sdg": "8 12",
+   "authors": "Md. Nazmul Huda\nMohammad Shariful Islam\nMohammad Fakhrul Islam\nMohammad Abdullah Al Mamun\nDebashis Saha\nMd. Faisal-E-Alam",
+   "unis": "Bangladesh Bank|bd\nBangladesh Army International University of Science and Technology|bd\nInternational University of Business Agriculture and Technology|bd\nSzéchenyi István University|hu\nGreen University of Bangladesh|bd\nJahangirnagar University|bd\nBegum Rokeya University|bd\nBangladesh Academy for Research and Development|bd"
+  },
+  {
+   "home": 0,
+   "doi": "10.1016/j.clscn.2026.100313",
+   "title": "Digital green synergies: Linking green cyber-physical systems, green supply chains integration, and green business intelligence to boost SMEs sustainability",
+   "journal": "Cleaner Logistics and Supply Chain",
+   "date": "2026-06",
+   "subjects": [
+    2,
+    5,
+    7
+   ],
+   "partners": [
+    "bard"
+   ],
+   "sdg": "9 12",
+   "authors": "Mohammad Nurul Alam\nTania Akter\nRa'ed Masa'deh\nHammad S. Alotaibi\nFariza Hashim\nJózsef Poór",
+   "unis": "University of Tabuk|sa\nBangladesh Academy for Research and Development|bd\nDaffodil International University|bd\nHungarian University of Agriculture and Life Sciences|hu\nThe University of Jordan|jo\nTaif University|sa\nSEGi University|my"
+  },
+  {
+   "home": 0,
+   "doi": "10.1007/s44202-026-00830-4",
+   "title": "Linking work motivation, employee engagement, job satisfaction, and employee health to employee performance in the industrial sector of emerging economy",
+   "journal": "Discover Psychology",
+   "date": "2026-07-31",
+   "subjects": [
+    1
+   ],
+   "partners": [
+    "bard"
+   ],
+   "sdg": "3 8",
+   "authors": "Tania Akter\nAbdullah Al Masud\nFatema-Tuz-Zohora\nJózsef Poór\nKatalin Szabó",
+   "unis": "Bangladesh Academy for Research and Development|bd\nBritannia University|bd\nHungarian University of Agriculture and Life Sciences|hu\nUniversity of Barishal|bd\nUniversity of Victoria|ca"
+  },
+  {
+   "home": 0,
+   "doi": "https://iannajournalofinterdisciplinarystudies.com/index.php/1/article/view/973",
+   "title": "Drivers of E-Tourism Adoption in Bangladesh: An Extended UTAUT Model Integrating Digital Literacy and Vacation Packages",
+   "journal": "Ianna Journal of Interdisciplinary Studies",
+   "date": "2026-01-05",
+   "subjects": [
+    7,
+    1
+   ],
+   "partners": [
+    "iubat",
+    "bard"
+   ],
+   "sdg": "8 9",
+   "authors": "Subrata Kumar\nRubaiyat Shabbir\nMd. Rashed\nMd. Ahsan Ahamed\nMd. Zaber Hossain\nMohammad Fakhrul Islam",
+   "unis": "Central Women's University|bd\nGopalganj Science and Technology University|bd\nInternational University of Business Agriculture and Technology|bd\nNorth Bengal International University|bd\nBangladesh Army University of Science and Technology (BAUST)|bd\nHungarian University of Agriculture and Life Sciences|hu\nBangladesh Academy for Research and Development|bd"
+  }
+ ],
+ "partners": [
+  {
+   "id": "iubat",
+   "short": "IUBAT",
+   "name": "International University of Business Agriculture and Technology",
+   "place": "Dhaka, Bangladesh",
+   "aims": "IUBAT was founded in 1991 as the first non-government university in Bangladesh, with human resource development as its mission. Our training serves the same purpose for researchers: skills they can put to use.",
+   "work": "Joint papers with its College of Business Administration, plus faculty development and training in research methods.",
+   "file": "partners/iubat.png",
+   "doc_file": "",
+   "doc_title": "",
+   "doc_text": "",
+   "group": "local"
+  },
+  {
+   "id": "bard",
+   "short": "BARD",
+   "name": "Bangladesh Academy for Research and Development (BARD)",
+   "place": "Dhaka, Bangladesh",
+   "aims": "BARD and Bangladesh Academy for Research and Development share a goal: helping researchers in Bangladesh produce work that international journals accept.",
+   "work": "The certificate training programme runs under both names, and our lead trainer teaches for both.",
+   "file": "partners/bard.png",
+   "doc_file": "",
+   "doc_title": "",
+   "doc_text": "",
+   "group": "local"
+  },
+  {
+   "id": "hstu",
+   "short": "HSTU",
+   "name": "Hajee Mohammad Danesh Science and Technology University (HSTU)",
+   "place": "Dinajpur, Bangladesh",
+   "aims": "HSTU is a public university, established in 1999 as the first science and technology university in northern Bangladesh. Its Department of Management wants MBA students to leave with strong research skills, and that is what our training is built for.",
+   "work": "In early 2024 we trained the department's MBA thesis students in our Batch 6, a two-month online course in research design, PLS-SEM and fsQCA. We also worked with students on their master's theses and developed that work for journal publication.",
+   "file": "partners/hstu.png",
+   "doc_file": "partners/hstu-letter.jpg",
+   "doc_title": "Agreement letter",
+   "doc_text": "Letter from the Department of Management, HSTU, 27 January 2024. Personal details are covered.",
+   "group": "local"
+  },
+  {
+   "id": "sze",
+   "short": "SZE",
+   "name": "Széchenyi István University",
+   "place": "Győr, Hungary",
+   "aims": "The university puts research, innovation, sustainable development and international partnerships at the centre of its mission. Most of our joint papers sit in the same area: energy, circular economy and green growth.",
+   "work": "Joint studies through research fellowships held by two of our founders, along with shared work on research methods.",
+   "file": "partners/sze.png",
+   "doc_file": "",
+   "doc_title": "",
+   "doc_text": "",
+   "group": "international"
+  },
+  {
+   "id": "kau",
+   "short": "KAU",
+   "name": "King Abdulaziz University",
+   "place": "Jeddah, Saudi Arabia",
+   "aims": "KAU aims to lift society through excellence in education and research, in line with Saudi Vision 2030. That fits our own aim of research that answers real social needs.",
+   "work": "Research collaboration, faculty development and training.",
+   "file": "partners/kau.png",
+   "doc_file": "",
+   "doc_title": "",
+   "doc_text": "",
+   "group": "international"
+  },
+  {
+   "id": "tdtu",
+   "short": "TDTU",
+   "name": "Ton Duc Thang University",
+   "place": "Ho Chi Minh City, Vietnam",
+   "aims": "TDTU is building itself into a research university of international standard and invests in strong research groups. We share that focus on research capacity.",
+   "work": "Research collaboration, faculty development and training.",
+   "file": "partners/tdtu.png",
+   "doc_file": "",
+   "doc_title": "",
+   "doc_text": "",
+   "group": "international"
+  }
+ ],
+ "people": [
+  {
+   "id": "f",
+   "name": "Mohammad Fakhrul Islam",
+   "file": "people/mohammad-fakhrul-islam.jpg",
+   "roles": "Founder and Chairman, Bangladesh Academy for Research and Development\nPhD Scholar and Adjunct Faculty, Hungarian University of Agriculture and Life Sciences (MATE), Hungary\nAssistant Professor (on study leave), Department of Business Administration, Stamford University Bangladesh\nResearch Fellow, Széchenyi István University, Győr, Hungary",
+   "bio": "Published in ABS/AJG, ABDC and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, Global Journal of Flexible Systems Management, International Review of Economics and Finance and Sustainable Development.",
+   "about": 1,
+   "instructor": 3,
+   "role": "Founder and Chairman, Bangladesh Academy for Research and Development",
+   "overview": "A researcher and university teacher with almost fifteen years in higher education. He works on sustainability, human resource management, technology adoption in business, and economics and energy studies.",
+   "scholar": "https://scholar.google.com/citations?user=8lKpvSMAAAAJ",
+   "orcid": "https://orcid.org/0000-0002-5638-5099",
+   "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research experience</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He has been a Research Fellow in the Department of Statistics, Finance and Controlling at Széchenyi István University in Győr, Hungary, since December 2025, after a visiting fellowship at its Sustainability Competence Centre from May 2024. He is also a Visiting Research Fellow at Ton Duc Thang University, Vietnam (since April 2026), a Visiting Researcher at Daffodil International University, Dhaka (since January 2025), and an Adjunct Research Associate at IUBAT, Dhaka (since February 2025).</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He is completing a PhD in Management and Business Administration Sciences at the Hungarian University of Agriculture and Life Sciences (MATE) on a Stipendium Hungaricum scholarship, with only the dissertation left. He holds an MBA (2012) and a BBA (2011) in Management from Rajshahi University, and a Postgraduate Diploma in Human Resource Management from the Bangladesh Institute of Management (2014).</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"wd\"} -->\n<section class=\"wp-block-group wd\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Publications</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>His papers appear in journals rated up to 3 in the ABS/AJG guide and A in the ABDC list, and in journals indexed in SSCI and SCIE. They cover the circular economy, environmental sustainability, energy, green innovation and supply chains.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_journal_list names=\"Business Strategy and the Environment; Global Journal of Flexible Systems Management; International Review of Economics & Finance; Sustainable Development; International Journal of Energy Research; Sustainable Futures; Resources, Conservation & Recycling Advances; Green Technologies and Sustainability\"]\n<!-- /wp:shortcode --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Teaching</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He joined Stamford University Bangladesh as a Lecturer in 2013 and is now an Assistant Professor there, on study leave. From 2024 to 2026 he was Adjunct Faculty at MATE in Hungary, teaching Leadership and Management to BSc and MSc students, and in 2012 and 2013 he lectured at Bangladesh University of Business and Technology. His courses include human resource management, organizational behaviour and international business.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Reviewing and editing</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Reviewer for more than 60 journals, including Industrial Marketing Management, Business Strategy and the Environment, Journal of Innovation &amp; Knowledge and Sage Open</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Associate Editor, Journal of Emerging Global Health and Global Business and Economics Journal</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Editorial board member, Canadian Journal of Business, Economics and Health Management</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Reviewer for the Academy of Management and EURAM conferences, 2025 and 2026</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Other activities</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Founder and Chairman, Bangladesh Academy for Research and Development (BARD)</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Co-founder and Secretary General, South Asia Initiative</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Papers at the Academy of Management meeting in Copenhagen and EURAM in Florence, 2025</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Panel speaker, UI GreenMetric 2026, Baku, and session co-chair, Kautz Conference 2026, Győr</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Columns in The Business Standard, Daily News Hungary and New Age</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->",
+   "tier": "1"
+  },
+  {
+   "id": "t",
+   "name": "Tania Akter",
+   "file": "people/tania-akter.jpg",
+   "roles": "Founder and Secretary General, Bangladesh Academy for Research and Development",
+   "bio": "",
+   "about": 2,
+   "instructor": 0,
+   "tier": "1",
+   "role": "Founder and Secretary General, Bangladesh Academy for Research and Development",
+   "overview": "A researcher and university teacher with more than ten years in higher education. She works on green human resource management, organizational management, sustainability, energy, supply chains, tourism and technology adoption in business.",
+   "scholar": "https://scholar.google.com/citations?user=YBbO4-wAAAAJ",
+   "orcid": "https://orcid.org/0009-0002-2500-7746",
+   "wos": "https://www.webofscience.com/wos/author/record/JJF-8687-2023",
+   "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research experience</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>She has been a Visiting Research Fellow at the Sustainability Competence Centre of Széchenyi István University in Győr, Hungary, since April 2026, and at Ton Duc Thang University, Vietnam, since March 2026. She is also a Visiting Researcher and Adjunct Faculty at Daffodil International University, Dhaka (since January 2025). From September 2023 to December 2024 she was a Research Assistant at the Hungarian University of Agriculture and Life Sciences (MATE).</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>She has been a PhD student at the Doctoral School of Economic and Regional Sciences of the Hungarian University of Agriculture and Life Sciences (MATE) since September 2023, on a Stipendium Hungaricum scholarship. She holds an MBA in Human Resource Management from Comilla University (2015) and a BBA in the same field (2013).</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"wd\"} -->\n<section class=\"wp-block-group wd\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Publications</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Her papers cover sustainable green practices in manufacturing, green digital technology in SMEs, artificial intelligence and sustainability, and the work and health of employees. They appear in journals of Elsevier, Springer Nature and Wiley, among others.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_journal_list names=\"Journal of Innovation & Knowledge; Sustainable Futures; Cleaner Logistics and Supply Chain; Discover Psychology; Emerging Science Journal; Sexuality, Gender & Policy\"]\n<!-- /wp:shortcode --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Teaching</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>She joined Britannia University in Cumilla, Bangladesh, as a Lecturer in Business Administration in October 2016 and is now on study leave. Her courses at bachelor's and master's level include human resource management, organizational behaviour, principles of management, business communication, economics and international business.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Reviewing</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Reviewer for journals including Business Strategy and the Environment, Global Journal of Flexible Systems Management, Journal of Cleaner Production and Sustainable Futures</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Reviewer for the Academy of Management conference, 2025</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Other activities</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Paper at the Academy of Management meeting in Philadelphia, 2026</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Bangladesh Sweden Trust Fund Scholarship, 2024</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Member of the Bangladesh Society for Human Resource Management and the Institute of Personnel Management</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Works with SmartPLS, SPSS, R, NVivo, VOSviewer, fsQCA and NCA</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+  },
+  {
+   "id": "r",
+   "name": "Md. Rashed",
+   "file": "people/md-rashed.jpg",
+   "roles": "COO and Lead Researcher, Bangladesh Academy for Research and Development\nAdjunct Research Fellow, International University of Business Agriculture and Technology (IUBAT)\nResearch Fellow, Széchenyi István University, Győr, Hungary",
+   "bio": "Published in ABS/AJG 3, ABDC A and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, Global Journal of Flexible Systems Management, Sustainable Futures and Sustainable Development.",
+   "about": 3,
+   "instructor": 1,
+   "role": "COO and Lead Researcher, Bangladesh Academy for Research and Development",
+   "overview": "A researcher, trainer and data analyst. He works on supply chain management, business sustainability, energy economics and sustainable development, and has taught research methods to faculty, professionals and thesis students since 2022.",
+   "scholar": "https://scholar.google.com/citations?user=kU3mK-4AAAAJ",
+   "orcid": "https://orcid.org/0000-0001-9994-878X",
+   "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research experience</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He has been a Visiting Researcher at the Sustainability Competence Centre of Széchenyi István University in Győr, Hungary, since March 2026, and an Adjunct Research Fellow at the College of Business Administration of IUBAT in Dhaka since February 2025. From November 2023 to October 2024 he was a Research Associate on a University Grants Commission of Bangladesh project about quality assurance in higher education.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He holds an MBA from Dalian University of Technology, China (2022), completed on a Chinese Government scholarship with a thesis on project resilience. His BBA is from IUBAT (2018), with a double major in Human Resource Management and Finance and Banking, also on a full scholarship.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"wd\"} -->\n<section class=\"wp-block-group wd\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Publications</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>His papers appear in journals rated up to 3 in the ABS/AJG guide and A in the ABDC list, and in journals indexed in SSCI and SCIE. They cover organizational resilience, the circular economy, green innovation and renewable energy, with methods such as PLS-SEM, fsQCA and panel data analysis.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_journal_list names=\"Business Strategy and the Environment; Global Journal of Flexible Systems Management; Journal of Innovation & Knowledge; Sustainable Development; International Journal of Energy Research; Sustainable Futures; Green Technologies and Sustainability; Circular Economy and Sustainability\"]\n<!-- /wp:shortcode --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Teaching</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>At the Bangladesh Academy for Research and Development (BARD) he has run research methodology courses since 2022, covering PLS-SEM, fsQCA, necessary condition analysis and systematic literature reviews. He was also a contractual Lecturer in Business Administration at Central Women’s University, Dhaka, from September 2024 to July 2025, teaching quality management, organizational behaviour, management accounting and banking.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Other activities</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Scientific Conference on Aviation Future, Vietnam Aviation Academy, 2023</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Journal Publication Award, inter-university undergraduate research symposium, United International University, 2017</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Management Executive, Accenture Footwear and Leather Products Limited, 2018 to 2019</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Works with SmartPLS, SPSS, fsQCA and R</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->",
+   "tier": "2"
+  },
+  {
+   "id": "n",
+   "name": "Md. Naeemur Rahman",
+   "file": "people/md-naeemur-rahman.jpg",
+   "roles": "Research Associate, Bangladesh Academy for Research and Development\nResearch Associate, Bangladesh Academy for Research and Development (BARD)",
+   "bio": "Works on statistics and research methodology, using R, SPSS and SmartPLS 4.",
+   "about": 4,
+   "instructor": 0,
+   "role": "Associate Researcher and Secondary Research Lead, Bangladesh Academy for Research and Development",
+   "overview": "A researcher trained in statistics. He works on sustainability and the Sustainable Development Goals, energy transition and efficiency, the circular economy and green innovation.",
+   "linkedin": "https://www.linkedin.com/in/naeemur-rahman-rifti-173r/",
+   "orcid": "https://orcid.org/0009-0002-1234-1542",
+   "wos": "https://www.webofscience.com/wos/author/record/HRD-5041-2023",
+   "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research experience</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He has been an Associate Researcher at Bangladesh Academy for Research and Development in Dhaka since June 2024. He designs and runs primary and secondary research that informs training, decisions and programme evaluation, from setting the research question to searching and judging sources, and he mentors junior and intern researchers. He is also a Research Associate at the Bangladesh Academy for Research and Development (BARD).</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He holds an MSc (2025) and a BSc (2022) in Statistics, both from the University of Dhaka.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"wd\"} -->\n<section class=\"wp-block-group wd\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Publications</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He has co-authored papers on the circular economy and green technology, renewable energy in the United States, and ecological decoupling. They appear in a journal rated 2 in the ABS/AJG guide and A in the ABDC list, and in journals indexed in SSCI and SCIE.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_journal_list names=\"Global Journal of Flexible Systems Management; Sustainable Development; International Journal of Energy Research\"]\n<!-- /wp:shortcode --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Reviewing</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Academy of Management Annual Meeting, 2026</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Sustainable Development</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Discover Sustainability</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>SN Business &amp; Economics</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>SN Social Sciences</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Software</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Stata, EViews and RStudio</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>SPSS, SmartPLS 4 and fsQCA</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+  },
+  {
+   "id": "b",
+   "name": "Md. Biplob Hossain",
+   "file": "people/md-biplob-hossain.jpg",
+   "roles": "Research Associate, Bangladesh Academy for Research and Development",
+   "bio": "",
+   "about": 5,
+   "instructor": 0,
+   "role": "Research Associate, Bangladesh Academy for Research and Development",
+   "overview": "A business graduate of the University of Dhaka. He has joined our research team as a Research Associate.",
+   "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He holds an MBA in Strategic and International Management (2019) and a BBA in Management (2017), both from the University of Dhaka.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Skills and languages</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Microsoft Word, Excel and PowerPoint</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Bangla (native) and English (professional level)</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+  },
+  {
+   "id": "k",
+   "name": "Md. Kamal Uddin",
+   "file": "people/md-kamal-uddin.jpg",
+   "roles": "Associate Professor, University of Liberal Arts Bangladesh (ULAB)",
+   "bio": "Published in ABS 3, ABDC A and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, International Journal of Energy Research and Sustainable Development.",
+   "about": 0,
+   "instructor": 2,
+   "role": "",
+   "overview": "",
+   "body": ""
+  }
+ ],
+ "faqs": [
+  [
+   "organization",
+   "What is Bangladesh Academy for Research and Development?",
+   "<!-- wp:paragraph -->\n<p>A research and training organization based in Dhaka, Bangladesh, with an office in Budapest, Hungary. We support researchers through training, joint research and consultancy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{about}}\">About Bangladesh Academy for Research and Development</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "organization",
+   "Who runs Bangladesh Academy for Research and Development?",
+   "<!-- wp:paragraph -->\n<p>The founders are Mohammad Fakhrul Islam, Chairman, and Tania Akter, Secretary General. Md. Rashed is our COO and lead researcher. Md. Naeemur Rahman leads our secondary research. Their profiles are on the About page.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{about}}\">About Bangladesh Academy for Research and Development</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "organization",
+   "Which universities and institutes do you work with?",
+   "<!-- wp:paragraph -->\n<p>In Bangladesh: IUBAT, the Bangladesh Academy for Research and Development (BARD) and Hajee Mohammad Danesh Science and Technology University (HSTU). Abroad: Széchenyi István University in Hungary, King Abdulaziz University in Saudi Arabia and Ton Duc Thang University in Vietnam.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{research}}\">More about our partners</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "organization",
+   "Do you have jobs or internships?",
+   "<!-- wp:paragraph -->\n<p>We publish open positions on the career page. You can also send your CV to [rc_email].</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{career}}\">See jobs and internships</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "organization",
+   "How can I contact you?",
+   "<!-- wp:paragraph -->\n<p>Send a WhatsApp message to [rc_whatsapp] or an email to [rc_email]. The addresses of both offices are at the bottom of every page.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>[rc_whatsapp_link]Ask on WhatsApp[/rc_whatsapp_link]</p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "services",
+   "What services do you offer?",
+   "<!-- wp:paragraph -->\n<p>Research methodology training, joint studies with universities, faculty development, and consultancy on research design, data analysis and writing for journals.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{research}}\">Research &amp; Development</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "services",
+   "Can you run a training for our department or university?",
+   "<!-- wp:paragraph -->\n<p>Yes. We train faculty and postgraduate students. Batch 6 was run online for MBA thesis students of HSTU. Write to us with your topic, group size and preferred dates.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>[rc_email_link]Write an email[/rc_email_link]</p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "services",
+   "Can you help me with my thesis or paper?",
+   "<!-- wp:paragraph -->\n<p>Yes, with advice on research design, data analysis and writing for journals. The research and the writing stay your own.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>[rc_whatsapp_link]Ask on WhatsApp[/rc_whatsapp_link]</p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "services",
+   "Do you guarantee publication in a journal?",
+   "<!-- wp:paragraph -->\n<p>No. Journals decide after peer review, and no one can promise the result. We teach you how to choose a suitable journal and prepare a sound manuscript.</p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "training",
+   "When does Batch 9 start and end?",
+   "<!-- wp:paragraph -->\n<p>It starts on 25 December 2026. Classes run from December to February, and completion and certificates follow in March 2027.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{training}}\">See the programme</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "training",
+   "Are the classes online?",
+   "<!-- wp:paragraph -->\n<p>Yes, live on Zoom. Batch 9 is planned with 18 to 24 classes.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{training}}\">See the programme</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "training",
+   "Who can join, and do I need experience?",
+   "<!-- wp:paragraph -->\n<p>Researchers, faculty members, postgraduate students and other academics can join. The programme begins with the basics of research, so you can start without advanced statistics.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{training}}\">See the programme</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "training",
+   "What will I learn?",
+   "<!-- wp:paragraph -->\n<p>Research basics, choosing a topic and a journal, research design, PLS-SEM, fsQCA, NCA, and reporting results. You will work with SmartPLS 4, SPSS, fsQCA 4.0 and Mendeley.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{training}}\">See the programme</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "training",
+   "How much does the course cost?",
+   "<!-- wp:paragraph -->\n<p>The fee for Batch 9 is BDT 5,000. Payment is not taken on this website, so ask us on WhatsApp how to pay.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>[rc_whatsapp_link]Ask on WhatsApp[/rc_whatsapp_link]</p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "training",
+   "How do I register?",
+   "<!-- wp:paragraph -->\n<p>To reserve a seat in Batch 9, send us your name, institution and email on WhatsApp.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>[rc_whatsapp_link]Ask on WhatsApp[/rc_whatsapp_link]</p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "training",
+   "Will I get a certificate?",
+   "<!-- wp:paragraph -->\n<p>Yes. Participants who complete the programme receive a certificate. For Batch 9 this is planned for March 2027.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{training}}\">See the programme</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "research",
+   "What topics does your research cover?",
+   "<!-- wp:paragraph -->\n<p>Sustainability and the circular economy, renewable energy, supply chains, Industry 4.0 and artificial intelligence, human resource management, entrepreneurship, and public health.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{publications}}\">See all publications</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "research",
+   "Where are your papers published?",
+   "<!-- wp:paragraph -->\n<p>In journals from publishers such as Wiley, Elsevier, Springer Nature and Taylor &amp; Francis. The Publications page lists them by subject.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{publications}}\">See all publications</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "research",
+   "How do I find a paper or its summary?",
+   "<!-- wp:paragraph -->\n<p>Type a title, journal or topic in the search box at the top of the page. Each title opens the publisher's page, where you can read the abstract.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"#sq\">Open the search box</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "research",
+   "What do the labels under each journal mean?",
+   "<!-- wp:paragraph -->\n<p>They show how the journal is ranked: Scopus quartile (Q1 is the top quarter), the ABS/AJG and ABDC journal guides, the Web of Science (WoS) index, and the impact factor (IF) where it is above 5.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{publications}}\">See all publications</a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "research",
+   "How can my institution start a joint study with you?",
+   "<!-- wp:paragraph -->\n<p>Email us your topic, your institution and what you hope to do together. We will reply to discuss the next steps.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>[rc_email_link]Write an email[/rc_email_link]</p>\n<!-- /wp:paragraph -->"
+  ]
+ ],
+ "jobs": [
+  [
+   "Research Team Leader",
+   "job"
+  ],
+  [
+   "Research Associate",
+   "job"
+  ],
+  [
+   "Research Assistant",
+   "job"
+  ],
+  [
+   "Research Intern",
+   "intern"
+  ],
+  [
+   "Training Intern",
+   "intern"
+  ]
+ ],
+ "events": [
+  [
+   "Agreement with Hajee Mohammad Danesh Science and Technology University",
+   "<!-- wp:paragraph -->\n<p>Bangladesh Academy for Research and Development signed a memorandum of understanding with the Department of Management for research training and supervision of MBA students.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"m14\"} -->\n<p class=\"m14\"><a href=\"{{research}}#hstu\"><b>About this partnership</b></a></p>\n<!-- /wp:paragraph -->"
+  ],
+  [
+   "Dinner with international delegates at Dhaka Club",
+   "<!-- wp:paragraph -->\n<p>Our team joined international delegates at an event hosted by Stamford University Bangladesh.</p>\n<!-- /wp:paragraph -->"
+  ]
+ ],
+ "batches": [
+  {
+   "title": "Batch 1",
+   "body": "<!-- wp:paragraph {\"className\": \"bp1\"} -->\n<p class=\"bp1\">Batch 1 has finished. Its dates, topics and photos will be added here.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "title": "Batch 2",
+   "body": "<!-- wp:paragraph {\"className\": \"bp1\"} -->\n<p class=\"bp1\">Batch 2 has finished. Its dates, topics and photos will be added here.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "title": "Batch 3",
+   "body": "<!-- wp:paragraph {\"className\": \"bp1\"} -->\n<p class=\"bp1\">Batch 3 has finished. Its dates, topics and photos will be added here.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "title": "Batch 4",
+   "body": "<!-- wp:paragraph {\"className\": \"bp1\"} -->\n<p class=\"bp1\">Batch 4 has finished. Its dates, topics and photos will be added here.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "title": "Batch 5",
+   "body": "<!-- wp:paragraph {\"className\": \"bp1\"} -->\n<p class=\"bp1\">Batch 5 has finished. Its dates, topics and photos will be added here.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "title": "Batch 6",
+   "body": "<!-- wp:heading {\"level\": 3, \"className\": \"bh\"} -->\n<h3 class=\"wp-block-heading bh\">Batch 6: HSTU MBA thesis students</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"bp1\"} -->\n<p class=\"bp1\">Run with the Department of Management at Hajee Mohammad Danesh Science and Technology University, online on Zoom, from 27 January to 30 March 2024.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"m20\"} -->\n<p class=\"m20\"><a class=\"btn\" href=\"{{research}}#hstu\">About this partnership</a></p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "title": "Batch 7",
+   "body": "<!-- wp:paragraph {\"className\": \"bp1\"} -->\n<p class=\"bp1\">Batch 7 has finished. Its dates, topics and photos will be added here.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "title": "Batch 8",
+   "body": "<!-- wp:paragraph {\"className\": \"bp1\"} -->\n<p class=\"bp1\">Batch 8 has finished. Its dates, topics and photos will be added here.</p>\n<!-- /wp:paragraph -->"
+  },
+  {
+   "title": "Batch 9",
+   "body": "<!-- wp:details {\"showContent\": true} -->\n<details class=\"wp-block-details\" open><summary>Part 1: Quality basics of research</summary><!-- wp:list {\"className\": \"col\"} -->\n<ul class=\"wp-block-list col\"><!-- wp:list-item -->\n<li>Introduction to quality research, qualitative and quantitative</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Finding key quality journals</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Journal quality benchmarks (AJG, WoS, Scopus)</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>High and low quality journals</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Finding a research topic</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Building a research contribution</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Types of research and finalizing a topic</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Research collaboration</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Outline of a research paper</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Using Mendeley for references and citations</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Reading journal papers</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Systematic literature review matrix</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Research funding</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Types of papers: thesis, review, conference, research</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Spotting predatory journals and conferences</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>International societies for publication, by subject</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></details>\n<!-- /wp:details -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>Part 2: Research design</summary><!-- wp:list {\"className\": \"col\"} -->\n<ul class=\"wp-block-list col\"><!-- wp:list-item -->\n<li>Basics of research design</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Types of research variables</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Setting up the theory for your paper</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Theoretical framework</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Conceptual framework</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Research hypotheses</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Research propositions, with a sample paper</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Qualitative and quantitative designs</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Target population and sampling techniques</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Primary and secondary data collection</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Data management, analysis strategies and measures</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></details>\n<!-- /wp:details -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>Part 3: Research methods and applications</summary><!-- wp:heading {\"level\": 4} -->\n<h4 class=\"wp-block-heading\">PLS-SEM (symmetric)</h4>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"className\": \"col\"} -->\n<ul class=\"wp-block-list col\"><!-- wp:list-item -->\n<li>Overview of PLS-SEM and its use in research</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Steps to apply PLS-SEM</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Identifying demographic variables</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Measurement model and structural model</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Applying models in SmartPLS 4 and SPSS</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Using PLS-SEM in a paper, start to finish</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\": 4} -->\n<h4 class=\"wp-block-heading\">fsQCA and NCA (asymmetric)</h4>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"className\": \"col\"} -->\n<ul class=\"wp-block-list col\"><!-- wp:list-item -->\n<li>Differences between PLS-SEM and fsQCA</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Why fsQCA in business research</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Data calibration and descriptive statistics</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Necessary condition analysis (NCA)</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Causal configurations</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Applying fsQCA in the fsQCA software</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Using fsQCA in a paper, start to finish</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></details>\n<!-- /wp:details -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>Reporting and discussing results</summary><!-- wp:list {\"className\": \"col\"} -->\n<ul class=\"wp-block-list col\"><!-- wp:list-item -->\n<li>Reporting tables, figures and model fit</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Theoretical, practical and policy implications</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Writing, revising and submitting to a journal</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></details>\n<!-- /wp:details -->",
+   "open": "1",
+   "programme": "Research Methodology and Advanced Analysis",
+   "start": "25 December 2026",
+   "period": "December to February",
+   "finish": "March 2027",
+   "classes": "18 to 24",
+   "projected": "1",
+   "platform": "Zoom",
+   "certificate": "1",
+   "fee": "BDT 5,000",
+   "summary": "A live online certificate programme, from research basics to PLS-SEM, fsQCA and NCA."
+  }
+ ],
+ "pages": {
+  "home": {
+   "title": "Home",
+   "slug": "home",
+   "description": "Bangladesh Academy for Research and Development trains researchers, builds research awareness, manages research projects from idea to publication and supports young researchers. We work from Dhaka and Budapest with universities and organizations at home and abroad.",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"hero\"} -->\n<section class=\"wp-block-group hero\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Where good questions become research that matters</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"lead\"} -->\n<p class=\"lead\">Bangladesh Academy for Research and Development trains researchers, builds research awareness, manages research projects from idea to publication and supports young researchers. We work from Dhaka and Budapest with universities and organizations at home and abroad.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"acts\"} -->\n<p class=\"acts\"><a class=\"btn\" href=\"{{research}}\">Research &amp; Development</a><a class=\"btn\" href=\"{{training}}\">Research &amp; Training</a><a class=\"btn\" href=\"{{home}}#partners\">Research Collaboration &amp; Network</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:shortcode -->\n[rc_carousel]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in two\"} -->\n<div class=\"wp-block-group in two\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Research, training and a working network</h2>\n<!-- /wp:heading -->\n\n<!-- wp:group {\"className\": \"rows\"} -->\n<div class=\"wp-block-group rows\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\"><a href=\"{{research}}\">Research &amp; Development</a></h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Joint studies and faculty development with universities at home and abroad.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\"><a href=\"{{training}}\">Research &amp; Training</a></h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Certificate training that goes from research basics to PLS-SEM, fsQCA and NCA. Batch 9 starts on 25 December 2026.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\"><a href=\"{{home}}#partners\">Research Collaboration &amp; Network</a></h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Three partners in Bangladesh and three universities in Saudi Arabia, Hungary and Vietnam.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"partners\", \"className\": \"sec flat\"} -->\n<section id=\"partners\" class=\"wp-block-group sec flat\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Our partners</h2>\n<!-- /wp:heading -->\n\n<!-- wp:shortcode -->\n[rc_partner_logos]\n<!-- /wp:shortcode -->\n\n<!-- wp:paragraph {\"className\": \"m32\"} -->\n<p class=\"m32\"><a class=\"btn\" href=\"{{research}}\">More about our partners</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"vision\"} -->\n<section id=\"vision\" class=\"wp-block-group\"><!-- wp:group {\"className\": \"vm sec\"} -->\n<div class=\"wp-block-group vm sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Vision</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>To be a globally recognized center of excellence for research, education and innovation that addresses critical societal challenges.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Mission</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>To conduct impactful research, provide quality training and education, and foster collaboration at the local and global levels.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\": \"vals\"} -->\n<div class=\"wp-block-group vals\"><!-- wp:group {\"className\": \"bg-g\"} -->\n<div class=\"wp-block-group bg-g\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Excellence</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>High standards from research through to training delivery.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\": \"bg-o\"} -->\n<div class=\"wp-block-group bg-o\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Integrity</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Ethical conduct in everything we do.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\": \"bg-b\"} -->\n<div class=\"wp-block-group bg-b\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Collaboration</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Working with universities and institutions worldwide.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\": \"bg-p\"} -->\n<div class=\"wp-block-group bg-p\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Diversity and inclusion</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Respect for people from every background.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\": \"bg-w\"} -->\n<div class=\"wp-block-group bg-w\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Innovation</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Creative approaches to complex problems.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"events\", \"className\": \"sec\"} -->\n<section id=\"events\" class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Events</h2>\n<!-- /wp:heading -->\n\n<!-- wp:shortcode -->\n[rc_next_batch]\n<!-- /wp:shortcode -->\n\n<!-- wp:shortcode -->\n[rc_events]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec flat\"} -->\n<section class=\"wp-block-group sec flat\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:shortcode -->\n[rc_latest_papers number=\"5\"]\n<!-- /wp:shortcode -->\n\n<!-- wp:paragraph {\"className\": \"m32\"} -->\n<p class=\"m32\"><a class=\"btn\" href=\"{{publications}}\">See all publications</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+  },
+  "projects": {
+   "title": "Projects & Collaboration",
+   "slug": "projects-collaboration",
+   "description": "We work with universities, research centers and other organizations on joint studies and funded projects. Project details will be added here once they are confirmed.",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-b\"} -->\n<section class=\"wp-block-group pg bg-b\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Projects &amp; Collaboration</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We work with universities, research centers and other organizations on joint studies and funded projects. Project details will be added here once they are confirmed.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Ways to collaborate</h2>\n<!-- /wp:heading -->\n\n<!-- wp:group {\"className\": \"three m32\"} -->\n<div class=\"wp-block-group three m32\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Joint studies</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We agree on a research question, share the data work and the analysis, and write the paper together.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Training for your institution</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We run courses for faculty and thesis students. Batch 6 was held with the Department of Management at HSTU.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Grant proposals</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We can join your proposal as a research partner and take on research design, data analysis or reporting.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\": \"fw\"} -->\n<div class=\"wp-block-group fw\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Fund a project with us</h2>\n<!-- /wp:heading -->\n\n<!-- wp:group {\"className\": \"three\"} -->\n<div class=\"wp-block-group three\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">What we propose</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We propose research in business, management and economics, together with supply chain management, industrial engineering, and engineering and operations management. These projects help organizations use resources better and recover from disruption.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>In energy and the environment, we cover renewable energy and sustainable energy systems, energy engineering and conversion, and environmental engineering and economics. The work extends to the circular economy, sustainable development and agricultural economics.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Our technology projects deal with artificial intelligence, robotics and information technology, business analytics and data science, and financial technology (FinTech). They look at how digital transformation changes firms and industries.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>For society and public policy, we propose studies in education, entrepreneurship and innovation, public health and health systems management, and law, governance and regulation.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">How we work</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We carry out primary and secondary research, from field research and surveys to systematic literature reviews.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>We plan each study around the requirements of the national or international agency or project behind it. This covers research policy, research planning and strategy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Our research also supports industry development, industry growth and firm growth, from the first question to findings that decision-makers can use.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Who we work with</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Six partner institutions in Bangladesh, Hungary, Saudi Arabia and Vietnam.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group -->\n\n<!-- wp:paragraph {\"className\": \"go\"} -->\n<p class=\"go\">[rc_email_link class=\"btn\"]Discuss a project[/rc_email_link]<a class=\"btn alt\" href=\"{{research}}\">More about our partners</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+  },
+  "research": {
+   "title": "Research & Development",
+   "slug": "research-development",
+   "description": "We work with six partners on joint studies, faculty development and research training.",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-g\"} -->\n<section class=\"wp-block-group pg bg-g\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Research &amp; Development</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>We work with six partners on joint studies, faculty development and research training.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:group {\"className\": \"three\"} -->\n<div class=\"wp-block-group three\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research collaboration</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Shared studies on sustainability, energy, innovation and management, from the research question to the published paper.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Faculty development</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Support for academic staff in research design, data analysis and writing for journals.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Training</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Courses for faculty and postgraduate students in PLS-SEM, fsQCA, NCA and related methods.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group -->\n\n<!-- wp:shortcode -->\n[rc_partners]\n<!-- /wp:shortcode -->\n\n<!-- wp:paragraph {\"className\": \"note\"} -->\n<p class=\"note\">Papers are listed under a partner when at least one author gives that institution as an affiliation. Partner descriptions are draft wording for each partner to confirm.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+  },
+  "training": {
+   "title": "Training",
+   "slug": "training",
+   "description": "A certificate training programme that takes researchers from the basics to advanced data analysis.",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-b\"} -->\n<section class=\"wp-block-group pg bg-b\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Research Methodology and Advanced Analysis</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A certificate training programme that takes researchers from the basics to advanced data analysis.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_batch_facts]\n<!-- /wp:shortcode -->\n\n<!-- wp:shortcode -->\n[rc_register]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Choose a batch</h2>\n<!-- /wp:heading -->\n\n<!-- wp:shortcode -->\n[rc_batches]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec bg-t\"} -->\n<section class=\"wp-block-group sec bg-t\"><!-- wp:group {\"className\": \"in three\"} -->\n<div class=\"wp-block-group in three\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Who can join</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Researchers</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Faculty members</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Postgraduate students</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Academics</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">What you prepare for</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Postdoctoral, PhD, MPhil and Master's projects and theses</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Funding and scholarship applications</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Publishing in top-tier journals</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Data analysis</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Software and tools</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>SPSS</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>SmartPLS 4</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>fsQCA 4.0</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Mendeley</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Instructors</h2>\n<!-- /wp:heading -->\n\n<!-- wp:shortcode -->\n[rc_instructors]\n<!-- /wp:shortcode -->\n\n<!-- wp:group {\"className\": \"go\"} -->\n<div class=\"wp-block-group go\"><!-- wp:shortcode -->\n[rc_register]\n<!-- /wp:shortcode -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#contact\">Ask a question first</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+  },
+  "about": {
+   "title": "About",
+   "slug": "about",
+   "description": "A research and training organization based in Bangladesh, with an office in Hungary. We support the research community through training, collaboration and consultancy.",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-p\"} -->\n<section class=\"wp-block-group pg bg-p\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">About Bangladesh Academy for Research and Development</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A research and training organization based in Bangladesh, with an office in Hungary. We support the research community through training, collaboration and consultancy.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Our Founders and Team Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"hint\"} -->\n<p class=\"hint\">Choose a name to open the profile.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_team]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+  },
+  "career": {
+   "title": "Career",
+   "slug": "career",
+   "description": "Jobs and internships in research, training and data analysis. Every new circular is published here.",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-p\"} -->\n<section class=\"wp-block-group pg bg-p\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Career with Bangladesh Academy for Research and Development</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Jobs and internships in research, training and data analysis. Every new circular is published here.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Jobs and internships</h2>\n<!-- /wp:heading -->\n\n<!-- wp:shortcode -->\n[rc_jobs]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec flat\"} -->\n<section class=\"wp-block-group sec flat\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">How to apply</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"ordered\": true, \"className\": \"how\"} -->\n<ol class=\"wp-block-list how\"><!-- wp:list-item -->\n<li><b>Read the circular</b>Open a position to see the work, the requirements and the deadline.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li><b>Send your CV</b>Email it to [rc_email] with the name of the position in the subject line.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li><b>Interview</b>We contact shortlisted applicants by email to arrange an interview.</li>\n<!-- /wp:list-item --></ol>\n<!-- /wp:list -->\n\n<!-- wp:paragraph {\"className\": \"go m36\"} -->\n<p class=\"go m36\">[rc_email_link class=\"btn\" subject=\"CV for Bangladesh Academy for Research and Development\"]Send your CV[/rc_email_link]<a class=\"btn alt\" href=\"{{about}}\">Meet the team</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+  },
+  "account": {
+   "title": "My account",
+   "slug": "my-account",
+   "description": "Your courses, payments, class resources and certificates in one place.",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg dark bg-d\"} -->\n<section class=\"wp-block-group pg dark bg-d\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">My account</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Your courses, payments, class resources and certificates in one place.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\": \"demo\"} -->\n<div class=\"wp-block-group demo\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:paragraph -->\n<p>This is a demo with a made-up student. Nothing is saved, no money can be sent, and the boxes do not accept typing, so no one can enter a real password here.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:shortcode -->\n[rc_account]\n<!-- /wp:shortcode --></section>\n<!-- /wp:group -->"
+  },
+  "publications": {
+   "title": "Publications",
+   "slug": "publications",
+   "description": "Papers affiliated with the Academy in Scopus",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"hero ph\"} -->\n<section class=\"wp-block-group hero ph\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Publications</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"lead\"} -->\n<p class=\"lead\">Papers affiliated with the Academy in Scopus</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_carousel]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:group {\"className\": \"blk\"} -->\n<div class=\"wp-block-group blk\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Our publications</h2>\n<!-- /wp:heading -->\n\n<!-- wp:shortcode -->\n[rc_paper_search]\n<!-- /wp:shortcode -->\n\n<!-- wp:paragraph {\"className\": \"rn\"} -->\n<p class=\"rn\">Rankings belong to the journal and can change every year. Scopus quartile: best category, SCImago 2025. ABS/AJG: 2024 guide. ABDC: 2025 list. Web of Science (WoS): index from WoS Journal Info. Impact factor (IF): 2025 value, shown when it is above 5. Checked December 2026.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_papers]\n<!-- /wp:shortcode -->\n\n<!-- wp:paragraph {\"className\": \"note\"} -->\n<p class=\"note\">Paper details come from Crossref, OpenAlex and the journals.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+  },
+  "events": {
+   "title": "Events",
+   "slug": "events",
+   "description": "Training dates, workshops, seminars and meetings of the Academy.",
+   "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-p\"} -->\n<section class=\"wp-block-group pg bg-p\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Events</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Training dates, workshops, seminars and meetings of the Academy.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:shortcode -->\n[rc_next_batch]\n<!-- /wp:shortcode -->\n\n<!-- wp:shortcode -->\n[rc_events]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+  }
+ },
+ "reviews": [
+  {
+   "id": "sandor-remsei",
+   "name": "Sándor Remsei PhD",
+   "role": "Dean, The Kautz Gyula Faculty of Business and Economics (Kautz Business School), Széchenyi István University, Győr, Hungary",
+   "text": "Bangladesh Academy for Research and Development gives researchers a solid grounding in research methods and academic publishing. Its founders have worked with Széchenyi István University through research fellowships and joint studies, and I value their commitment to careful, collaborative research. I am pleased to recommend the Academy to researchers and institutions looking for a reliable partner.",
+   "file": "reviews/sandor-remsei.jpg"
+  },
+  {
+   "id": "laszlo-vasa",
+   "name": "Professor Dr. László Vasa",
+   "role": "Head of the Doctoral School of Regional Sciences and Business Administration, Széchenyi István University, Hungary",
+   "text": "I know Mohammad Fakhrul Islam, a founder of Bangladesh Academy for Research and Development, well, as he has worked under my close supervision, and his team is incredible. I have full confidence in their abilities and potential. They have proven it through their skills, their activities and their commitment to what they do.",
+   "file": "reviews/laszlo-vasa.jpg"
+  },
+  {
+   "id": "farid-hossain-talukder",
+   "name": "Md Farid Hossain Talukder, PhD",
+   "role": "Assistant Professor of Management, School of Business, McNeese State University, LA, USA",
+   "text": "I know the training programs of Bangladesh Academy for Research and Development, its researchers and the research projects they have handled. I have always admired their work, and I gladly recommend the organization.",
+   "file": "reviews/farid-hossain-talukder.jpg"
+  },
+  {
+   "id": "mayeen-uddin-khandaker",
+   "name": "Prof. Dr. Mayeen Uddin Khandaker",
+   "role": "Professor, Faculty of Engineering and Technology, Sunway University, Malaysia",
+   "text": "As an advisory member of Bangladesh Academy for Research and Development, I know this team and its work well. They are connecting Bangladesh with the world through cutting-edge research, and they are helping to build a new generation with strong research abilities.",
+   "file": "reviews/mayeen-uddin-khandaker.jpg"
+  },
+  {
+   "id": "jozsef-poor",
+   "name": "Dr. József Poór",
+   "role": "Professor Emeritus, Hungarian University of Agriculture and Life Sciences (MATE), Hungary",
+   "text": "Mohammad Fakhrul Islam and Tania Akter, founders of Bangladesh Academy for Research and Development, are my PhD students. I have seen their abilities, their passion and their dedication to research that serves their nation, Bangladesh. I highly recommend their organization for any research project they take on and any program they offer.",
+   "file": "reviews/jozsef-poor.jpg"
+  }
+ ],
+ "board": {
+  "title": "Institutional Ethical Review Board",
+  "slug": "institutional-research-ethical-board",
+  "description": "The members of the board, with their positions, education and research.",
+  "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-p\"} -->\n<section class=\"wp-block-group pg bg-p\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Institutional Ethical Review Board</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The members of the board, with their positions, education and research.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members of the board</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"hint\"} -->\n<p class=\"hint\">Choose a name to open the profile.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_board]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->",
+  "members": [
+   {
+    "slug": "mohammad-fakhrul-islam",
+    "name": "Mohammad Fakhrul Islam",
+    "role": "Founder and Chairman, Bangladesh Academy for Research and Development",
+    "overview": "More than fourteen years in higher education, with academic and research posts at six universities.",
+    "file": "board/mohammad-fakhrul-islam.jpg",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Positions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Adjunct Faculty, Department of Agricultural Management and Leadership Sciences, Hungarian University of Agriculture and Life Sciences (MATE)</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Research Fellow, Faculty of Economics, Széchenyi István University</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Assistant Professor (on study leave), Stamford University Bangladesh</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Visiting research fellow or faculty member at universities in Bangladesh, India and Vietnam</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Founder of Bangladesh Research Watch (BRW), the first research monitoring watchdog in the country</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>PhD student, School of Economic and Regional Sciences, Hungarian University of Agriculture and Life Sciences (MATE), on a full scholarship from the Hungarian government</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Fields: sustainability, management, human resource management, organizational behaviour, technology and sustainable development</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Papers with SAGE, Wiley, Springer, Emerald, Elsevier, Taylor &amp; Francis and Inderscience, indexed in ABDC, ABS, Scopus and Web of Science</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Reviewer for international journals</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "slug": "abdullah-al-masud",
+    "name": "Dr. Abdullah Al Masud",
+    "role": "Professor in Management, University of Barishal, Bangladesh",
+    "overview": "A management scholar with more than a hundred publications.",
+    "file": "board/abdullah-al-masud.jpg",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Positions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Post-doctoral research, Gustavson School of Business, University of Victoria, British Columbia, Canada</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Earlier posts: department chairman and dean of the business faculty</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>PhD, Jahangirnagar University, Bangladesh</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>MBA and BBA, Rajshahi University, Bangladesh</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "slug": "md-kamal-uddin",
+    "name": "Dr. Md. Kamal Uddin",
+    "role": "Associate Professor, University of Liberal Arts Bangladesh (ULAB)",
+    "overview": "At ULAB since May 2023, after his PhD in China.",
+    "file": "board/md-kamal-uddin.jpg",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Positions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Before ULAB: full-time faculty, School of Business and Economics, Metropolitan University, Sylhet</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>PhD, School of Economics and Management (accredited by AACSB, EQUIS and AMBA), Dalian University of Technology, China</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Articles in SSCI and SCIE journals, including Energy Policy, Journal of Cleaner Production and Energy</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Reviewer for journals of Elsevier, Springer, Taylor &amp; Francis and others</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "slug": "md-jahangir-alam",
+    "name": "Dr. Md. Jahangir Alam",
+    "role": "Associate Professor, Jatiya Kabi Kazi Nazrul Islam University, Bangladesh",
+    "overview": "A teacher and research supervisor in the Department of Management.",
+    "file": "board/md-jahangir-alam.jpg",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Positions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Former chairman, Department of Management, Jatiya Kabi Kazi Nazrul Islam University</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>PhD, Jagannath University</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>BBA and MBA, University of Rajshahi</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Fields: management, higher education and research development</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "slug": "md-salman-sohel",
+    "name": "Md. Salman Sohel",
+    "role": "Assistant Professor and Head, Development Studies, Daffodil International University, Bangladesh",
+    "overview": "A qualitative researcher and well-known research trainer in Bangladesh.",
+    "file": "board/md-salman-sohel.jpg",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>PhD student, School of Management, University of Science and Technology of China</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>More than 50 research articles in leading journals</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Work on research training, capacity building and interdisciplinary research</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "slug": "md-kausar-alam",
+    "name": "Dr. Md. Kausar Alam",
+    "role": "Associate Professor, BRAC Business School, BRAC University, Bangladesh",
+    "overview": "A researcher in accounting and governance, and a trainer in qualitative research and NVivo.",
+    "file": "board/md-kausar-alam.jpg",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>PhD, Universiti Putra Malaysia (UPM), completed on time</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>MBA and BBA, Department of Accounting and Information Systems, Jagannath University, Dhaka</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Fields: accounting, finance, Islamic finance, corporate governance and qualitative research</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Articles and book chapters indexed in Scopus and Web of Science</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Journals</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Asian Review of Accounting</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Pacific Accounting Review</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Journal of Public Affairs</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Journal of Islamic Accounting and Business Research</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Qualitative Research in Organizations and Management</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Asian Journal of Accounting Research</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Journal of Asian Finance, Economics and Business</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>International Journal of Sociology and Social Policy</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Asian Economic and Financial Review</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Other activities</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Social and voluntary work</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "slug": "md-rashed",
+    "name": "Md Rashed",
+    "role": "COO and Lead Researcher, Bangladesh Academy for Research and Development",
+    "overview": "A researcher, university teacher and reviewer for established journals.",
+    "file": "board/md-rashed.jpg",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Positions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Teaching at Central Women's University, Dhaka, Bangladesh</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Visiting researcher, International University of Business Agriculture and Technology (IUBAT)</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Research Assistant, BI Norwegian Business School, Oslo, Norway</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Research Assistant, University Grants Commission (UGC), Bangladesh</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Research Associate (Data Analyst), BRAC Business School, BRAC University</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>MBA, Dalian University of Technology, China</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>BBA, International University of Business Agriculture and Technology, Dhaka, Bangladesh</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Articles in leading journals of his field, and reviewer for established journals</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   }
+  ],
+  "section": "<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"ethical-review-board\", \"className\": \"sec brs\"} -->\n<section id=\"ethical-review-board\" class=\"wp-block-group sec brs\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Institutional Ethical Review Board</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The members of the board, with their positions, education and research.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_board_preview]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+ },
+ "network": {
+  "title": "Collaboration Network",
+  "section": "<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"collaboration-network\", \"className\": \"sec\"} -->\n<section id=\"collaboration-network\" class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Collaboration Network</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Universities and institutions whose researchers have published with us.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_network]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->",
+  "items": [
+   {
+    "name": "International University of Business Agriculture and Technology",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 19,
+    "lat": "23.88",
+    "lon": "90.39",
+    "units": "",
+    "file": "partners/iubat.png",
+    "short": ""
+   },
+   {
+    "name": "Széchenyi István University",
+    "country": "hu",
+    "place": "Győr",
+    "docs": 19,
+    "lat": "47.69",
+    "lon": "17.63",
+    "units": "",
+    "file": "partners/sze.png",
+    "short": ""
+   },
+   {
+    "name": "Hungarian University of Agriculture and Life Sciences",
+    "country": "hu",
+    "place": "Gödöllő",
+    "docs": 11,
+    "lat": "47.59",
+    "lon": "19.36",
+    "units": "",
+    "file": "network/mate.jpg",
+    "short": "MATE"
+   },
+   {
+    "name": "University of Liberal Arts Bangladesh",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 8,
+    "lat": "23.76",
+    "lon": "90.35",
+    "units": "",
+    "file": "network/ulab.jpg",
+    "short": ""
+   },
+   {
+    "name": "Daffodil International University",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 6,
+    "lat": "23.88",
+    "lon": "90.32",
+    "units": "",
+    "file": "network/diu.jpg",
+    "short": ""
+   },
+   {
+    "name": "International American University",
+    "country": "us",
+    "place": "Los Angeles, California",
+    "docs": 6,
+    "lat": "34.06",
+    "lon": "-118.30",
+    "units": "",
+    "file": "network/iau.jpg",
+    "short": ""
+   },
+   {
+    "name": "University of Victoria",
+    "country": "ca",
+    "place": "Victoria, British Columbia",
+    "docs": 3,
+    "lat": "48.46",
+    "lon": "-123.31",
+    "units": "Peter B. Gustavson School of Business",
+    "file": "network/uvic.jpg",
+    "short": "UVic"
+   },
+   {
+    "name": "Central Michigan University",
+    "country": "us",
+    "place": "Mount Pleasant, Michigan",
+    "docs": 3,
+    "lat": "43.59",
+    "lon": "-84.77",
+    "units": "",
+    "file": "network/cmu.jpg",
+    "short": ""
+   },
+   {
+    "name": "Sanming University",
+    "country": "cn",
+    "place": "Sanming, Fujian",
+    "docs": 3,
+    "lat": "26.26",
+    "lon": "117.64",
+    "units": "",
+    "file": "network/sanming.jpg",
+    "short": ""
+   },
+   {
+    "name": "Begum Rokeya University",
+    "country": "bd",
+    "place": "Rangpur",
+    "docs": 3,
+    "lat": "25.72",
+    "lon": "89.26",
+    "units": "",
+    "file": "network/brur.jpg",
+    "short": "BRUR"
+   },
+   {
+    "name": "University of Applied Sciences Upper Austria",
+    "country": "at",
+    "place": "Steyr",
+    "docs": 3,
+    "lat": "48.04",
+    "lon": "14.42",
+    "units": "School of Management",
+    "file": "network/fhooe.jpg",
+    "short": "FH OÖ"
+   },
+   {
+    "name": "Stamford University Bangladesh",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 3,
+    "lat": "23.75",
+    "lon": "90.41",
+    "units": "",
+    "file": "network/stamford.jpg",
+    "short": ""
+   },
+   {
+    "name": "University of Barishal",
+    "country": "bd",
+    "place": "Barishal",
+    "docs": 3,
+    "lat": "22.66",
+    "lon": "90.36",
+    "units": "",
+    "file": "network/barishal.jpg",
+    "short": "BU"
+   },
+   {
+    "name": "Supply Chain Intelligence Institute Austria",
+    "country": "at",
+    "place": "Vienna",
+    "docs": 3,
+    "lat": "48.21",
+    "lon": "16.37",
+    "units": "",
+    "file": "network/ascii.jpg",
+    "short": "ASCII"
+   },
+   {
+    "name": "The City University of New York",
+    "country": "us",
+    "place": "New York",
+    "docs": 2,
+    "lat": "40.75",
+    "lon": "-73.98",
+    "units": "",
+    "file": "network/cuny.jpg",
+    "short": ""
+   },
+   {
+    "name": "Sunway University",
+    "country": "my",
+    "place": "Bandar Sunway, Selangor",
+    "docs": 2,
+    "lat": "3.07",
+    "lon": "101.60",
+    "units": "Sunway Business School",
+    "file": "network/sunway.jpg",
+    "short": ""
+   },
+   {
+    "name": "Vytautas Magnus University",
+    "country": "lt",
+    "place": "Kaunas",
+    "docs": 2,
+    "lat": "54.90",
+    "lon": "23.91",
+    "units": "",
+    "file": "network/vmu.jpg",
+    "short": ""
+   },
+   {
+    "name": "Baruch College",
+    "country": "us",
+    "place": "New York",
+    "docs": 2,
+    "lat": "40.74",
+    "lon": "-73.98",
+    "units": "",
+    "file": "network/baruch.jpg",
+    "short": ""
+   },
+   {
+    "name": "Jahangirnagar University",
+    "country": "bd",
+    "place": "Savar, Dhaka",
+    "docs": 2,
+    "lat": "23.88",
+    "lon": "90.27",
+    "units": "",
+    "file": "network/ju.jpg",
+    "short": ""
+   },
+   {
+    "name": "Green University of Bangladesh",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 2,
+    "lat": "23.83",
+    "lon": "90.57",
+    "units": "",
+    "file": "network/green.jpg",
+    "short": ""
+   },
+   {
+    "name": "Washington University of Science and Technology",
+    "country": "us",
+    "place": "Alexandria, Virginia",
+    "docs": 2,
+    "lat": "38.80",
+    "lon": "-77.08",
+    "units": "",
+    "file": "network/wust.jpg",
+    "short": ""
+   },
+   {
+    "name": "Central Women's University",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 2,
+    "lat": "23.72",
+    "lon": "90.42",
+    "units": "",
+    "file": "network/cwu.jpg",
+    "short": ""
+   },
+   {
+    "name": "Universiti Putra Malaysia",
+    "country": "my",
+    "place": "Serdang, Selangor",
+    "docs": 1,
+    "lat": "3.00",
+    "lon": "101.71",
+    "units": "",
+    "file": "network/upm.jpg",
+    "short": ""
+   },
+   {
+    "name": "Guangxi University",
+    "country": "cn",
+    "place": "Nanning, Guangxi",
+    "docs": 1,
+    "lat": "22.84",
+    "lon": "108.29",
+    "units": "",
+    "file": "network/guangxi.jpg",
+    "short": ""
+   },
+   {
+    "name": "The University of Jordan",
+    "country": "jo",
+    "place": "Amman",
+    "docs": 1,
+    "lat": "32.01",
+    "lon": "35.87",
+    "units": "School of Business",
+    "file": "network/jordan.jpg",
+    "short": "JU"
+   },
+   {
+    "name": "Taif University",
+    "country": "sa",
+    "place": "Taif",
+    "docs": 1,
+    "lat": "21.43",
+    "lon": "40.49",
+    "units": "",
+    "file": "network/taif.jpg",
+    "short": ""
+   },
+   {
+    "name": "University of Dhaka",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 1,
+    "lat": "23.73",
+    "lon": "90.39",
+    "units": "",
+    "file": "network/dhaka.jpg",
+    "short": "DU"
+   },
+   {
+    "name": "Farabi University",
+    "country": "kz",
+    "place": "Almaty",
+    "docs": 1,
+    "lat": "43.22",
+    "lon": "76.92",
+    "units": "",
+    "file": "network/farabi.jpg",
+    "short": ""
+   },
+   {
+    "name": "University of Tabuk",
+    "country": "sa",
+    "place": "Tabuk",
+    "docs": 1,
+    "lat": "28.38",
+    "lon": "36.49",
+    "units": "",
+    "file": "network/tabuk.jpg",
+    "short": ""
+   },
+   {
+    "name": "Monash University Malaysia",
+    "country": "my",
+    "place": "Bandar Sunway, Selangor",
+    "docs": 1,
+    "lat": "3.06",
+    "lon": "101.60",
+    "units": "",
+    "file": "network/monash.jpg",
+    "short": ""
+   },
+   {
+    "name": "INTI International University",
+    "country": "my",
+    "place": "Nilai, Negeri Sembilan",
+    "docs": 1,
+    "lat": "2.81",
+    "lon": "101.76",
+    "units": "",
+    "file": "network/inti.jpg",
+    "short": ""
+   },
+   {
+    "name": "Universiti Sultan Zainal Abidin",
+    "country": "my",
+    "place": "Kuala Terengganu",
+    "docs": 1,
+    "lat": "5.40",
+    "lon": "103.08",
+    "units": "",
+    "file": "network/unisza.jpg",
+    "short": "UniSZA"
+   },
+   {
+    "name": "Lamar University",
+    "country": "us",
+    "place": "Beaumont, Texas",
+    "docs": 1,
+    "lat": "30.04",
+    "lon": "-94.07",
+    "units": "College of Engineering",
+    "file": "network/lamar.jpg",
+    "short": ""
+   },
+   {
+    "name": "Dhofar University",
+    "country": "om",
+    "place": "Salalah",
+    "docs": 1,
+    "lat": "17.05",
+    "lon": "54.08",
+    "units": "",
+    "file": "network/dhofar.jpg",
+    "short": ""
+   },
+   {
+    "name": "Ahsanullah University of Science and Technology",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 1,
+    "lat": "23.76",
+    "lon": "90.41",
+    "units": "",
+    "file": "network/aust.jpg",
+    "short": ""
+   },
+   {
+    "name": "East West University",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 1,
+    "lat": "23.77",
+    "lon": "90.43",
+    "units": "",
+    "file": "network/ewu.jpg",
+    "short": ""
+   },
+   {
+    "name": "SEGi University",
+    "country": "my",
+    "place": "Petaling Jaya, Selangor",
+    "docs": 1,
+    "lat": "3.15",
+    "lon": "101.58",
+    "units": "",
+    "file": "network/segi.jpg",
+    "short": ""
+   },
+   {
+    "name": "Gopalganj Science and Technology University",
+    "country": "bd",
+    "place": "Gopalganj",
+    "docs": 1,
+    "lat": "22.97",
+    "lon": "89.82",
+    "units": "",
+    "file": "network/gstu.jpg",
+    "short": ""
+   },
+   {
+    "name": "Southeast University",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 1,
+    "lat": "23.77",
+    "lon": "90.42",
+    "units": "",
+    "file": "network/southeast.jpg",
+    "short": ""
+   },
+   {
+    "name": "Karakoram International University",
+    "country": "pk",
+    "place": "Gilgit",
+    "docs": 1,
+    "lat": "35.92",
+    "lon": "74.37",
+    "units": "",
+    "file": "network/kiu.jpg",
+    "short": ""
+   },
+   {
+    "name": "Bangladesh Army University of Science and Technology (BAUST)",
+    "country": "bd",
+    "place": "Saidpur",
+    "docs": 1,
+    "lat": "25.77",
+    "lon": "88.90",
+    "units": "",
+    "file": "network/baust.jpg",
+    "short": ""
+   },
+   {
+    "name": "Bangladesh Army International University of Science and Technology",
+    "country": "bd",
+    "place": "Cumilla",
+    "docs": 1,
+    "lat": "23.48",
+    "lon": "91.12",
+    "units": "",
+    "file": "network/baiust.jpg",
+    "short": ""
+   },
+   {
+    "name": "Bangladesh Bank",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 1,
+    "lat": "23.73",
+    "lon": "90.42",
+    "units": "",
+    "file": "network/bangladesh-bank.jpg",
+    "short": ""
+   },
+   {
+    "name": "Trine University",
+    "country": "us",
+    "place": "Angola, Indiana",
+    "docs": 1,
+    "lat": "41.63",
+    "lon": "-85.01",
+    "units": "",
+    "file": "network/trine.jpg",
+    "short": ""
+   },
+   {
+    "name": "North Bengal International University",
+    "country": "bd",
+    "place": "Rajshahi",
+    "docs": 1,
+    "lat": "24.37",
+    "lon": "88.62",
+    "units": "",
+    "file": "network/nbiu.jpg",
+    "short": ""
+   },
+   {
+    "name": "Fulton-Montgomery Community College",
+    "country": "us",
+    "place": "Johnstown, New York",
+    "docs": 1,
+    "lat": "43.01",
+    "lon": "-74.37",
+    "units": "",
+    "file": "network/fmcc.jpg",
+    "short": ""
+   },
+   {
+    "name": "Sonargaon University",
+    "country": "bd",
+    "place": "Dhaka",
+    "docs": 1,
+    "lat": "23.75",
+    "lon": "90.39",
+    "units": "",
+    "file": "network/sonargaon.jpg",
+    "short": ""
+   },
+   {
+    "name": "Britannia University",
+    "country": "bd",
+    "place": "Cumilla",
+    "docs": 1,
+    "lat": "23.46",
+    "lon": "91.18",
+    "units": "",
+    "file": "network/britannia.jpg",
+    "short": ""
+   }
+  ],
+  "home": "<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"collaboration-network\", \"className\": \"sec bg-b\"} -->\n<section id=\"collaboration-network\" class=\"wp-block-group sec bg-b\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Collaboration Network</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Universities and institutions whose researchers have published with us.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_network view=\"home\"]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+ },
+ "support": {
+  "title": "Support the Academy",
+  "slug": "support",
+  "description": "Support urgent research, training, internships, mentors, workshops, seminars, conferences and travel grants for young researchers.",
+  "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"spt\"} -->\n<section class=\"wp-block-group spt\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Support the Academy</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Your gift helps young researchers learn, travel, find good mentors and study the questions that cannot wait.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"go\"} -->\n<p class=\"go\"><a class=\"btn\" href=\"#give\">Make a gift</a><a class=\"btn alt\" href=\"#areas\">See what you can support</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/hero.jpg\" alt=\"A student speaks at a university workshop in Rangpur\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec spm\"} -->\n<section class=\"wp-block-group sec spm\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Good research starts with people who get a chance</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Bangladesh Academy for Research and Development trains researchers and carries out joint studies with universities at home and abroad. With your support, we can do this for more people and on more questions.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_facts]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"why\", \"className\": \"sec spw\"} -->\n<section id=\"why\" class=\"wp-block-group sec spw\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:group {\"className\": \"spp\"} -->\n<div class=\"wp-block-group spp\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Why your support matters</h2>\n<!-- /wp:heading -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Some questions cannot wait</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>After a flood or a sudden price rise, data must be collected at once. A decision on a grant can take months.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Talent needs a chance</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Some young researchers have strong ideas but cannot pay for training, software or travel.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Good mentors change careers</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>An experienced mentor shows a young researcher how to plan a study and how to answer reviewers.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research should stay independent</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Support from many people helps us choose questions because they matter, not because someone pays for them.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/why.jpg\" alt=\"A student stands and presents an idea\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"areas\", \"className\": \"sec\"} -->\n<section id=\"areas\" class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What you can support</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"hint\"} -->\n<p class=\"hint\">Choose an area, or suggest a particular study that needs attention now.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:group {\"className\": \"spa\"} -->\n<div class=\"wp-block-group spa\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/urgent.jpg\" alt=\"A man carries his belongings through flood water in Sylhet\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Urgent research</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A study that has to start now, for example after a disaster or a sudden change in the economy or in public health.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Field work and data collection</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Data analysis and software</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Open access fees, so everyone can read the results</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-urgent\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/training.jpg\" alt=\"A participant takes notes at a workshop\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Training for young talent</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Places in our research training for students and young researchers who cannot pay the fee.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Course places</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Books and software</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Help with a first paper</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-training\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/internship.jpg\" alt=\"Three students work at one table\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Internship programs</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Internships in research, training and data analysis, so students learn by working on real studies.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>An allowance for interns</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Time of an experienced supervisor</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Computers and data</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-internship\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/mentor.jpg\" alt=\"A speaker talks to students at a long table\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Mentors from leading institutions</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Experienced researchers from leading universities who guide our young researchers, online or in person.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Fees for mentors</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Guest lectures</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Regular feedback on studies and drafts</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-mentor\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/workshop.jpg\" alt=\"A trainer leads a workshop for students\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Research workshops</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>One or two days of practice in methods, data analysis or writing a paper. You can pay for a workshop or arrange one with us.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Trainers and learning materials</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>A room, computers and internet</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Free places for students</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-workshop\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/seminar.jpg\" alt=\"Students listen at a long table\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Seminars</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A talk by a researcher on one topic, followed by a discussion. You can pay for a seminar, or offer a speaker or a room.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Travel and fees for speakers</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>A room and online access</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Recordings that everyone can watch</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-seminar\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/conference.jpg\" alt=\"A hall with long tables at a university event\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Conferences</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A meeting where researchers from different universities present and discuss their work. You can sponsor a conference or arrange one with us.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>The venue and equipment</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Travel for invited speakers</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Lower fees for students</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-conference\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/travel.jpg\" alt=\"An airplane at the airport in Dhaka\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Travel grants</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Help for talented young researchers who have a paper accepted at a conference or a place for a research visit.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Conference fees</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Tickets and a place to stay</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Visa costs</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-travel\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:image -->\n<figure class=\"wp-block-image\"><img src=\"{{assets}}/img/support/general.jpg\" alt=\"A university library in Bangladesh\"/></figure>\n<!-- /wp:image -->\n\n<!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Where it is needed most</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>You leave the choice to us. We use your gift where the need is greatest.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph {\"className\": \"spl\"} -->\n<p class=\"spl\">Your gift can pay for:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Research tools and databases</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Running costs and this website</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Small costs that no grant covers</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p><a class=\"btn alt\" href=\"#give-general\">Support this</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"ways\", \"className\": \"sec flat\"} -->\n<section id=\"ways\" class=\"wp-block-group sec flat\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Ways to give</h2>\n<!-- /wp:heading -->\n\n<!-- wp:group {\"className\": \"rows spy\"} -->\n<div class=\"wp-block-group rows spy\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Give once</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Any amount helps.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Give every month</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A regular gift lets us plan ahead.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Sponsor one person</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Pay for a course place, an internship or a trip for one young researcher.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Fund a study</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For companies, foundations and universities that need a question answered.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Give your time</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Mentor a young researcher, teach a session or review a draft.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Give equipment or data</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Books, software licenses, computers or data that you can share.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Arrange an event with us</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For universities, companies and groups that want to host a workshop, seminar or conference.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"give\", \"className\": \"sec spg\"} -->\n<section id=\"give\" class=\"wp-block-group sec spg\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Make a gift</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"hint\"} -->\n<p class=\"hint\">Tell us what you would like to support. We reply with the next steps and the payment details.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_give]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"promises\", \"className\": \"sec\"} -->\n<section id=\"promises\" class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:group {\"className\": \"spq\"} -->\n<div class=\"wp-block-group spq\"><!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What we promise</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"className\": \"spc\"} -->\n<ul class=\"wp-block-list spc\"><!-- wp:list-item -->\n<li>We use your gift for the area you chose. If that is not possible, we ask you first.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>You get a written confirmation of your gift and a short report on how it was used.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Supporters do not decide our results, our authors or what we publish.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Studies that involve people go to our <a href=\"{{board}}\">Institutional Ethical Review Board</a> first.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>We name supporters only if they agree.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></div>\n<!-- /wp:group -->\n\n<!-- wp:group -->\n<div class=\"wp-block-group\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Questions about giving</h2>\n<!-- /wp:heading -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>Can I give from outside Bangladesh?</summary><!-- wp:paragraph -->\n<p>Please write to us before you send money. Donations from abroad to organizations in Bangladesh can need approval from the authorities. We tell you what is possible.</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>Can I deduct my gift from my tax?</summary><!-- wp:paragraph -->\n<p>That depends on the rules in your country, so we cannot promise it. Please ask your tax office or adviser.</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>Can I choose a study or a person?</summary><!-- wp:paragraph -->\n<p>You can choose an area or suggest a study. We select the people ourselves, by their work and their need, so the choice is fair.</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->\n\n<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>What is the smallest gift?</summary><!-- wp:paragraph -->\n<p>There is no smallest amount.</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group -->\n\n<!-- wp:paragraph {\"className\":\"note spz\"} -->\n<p class=\"note spz\"><span>The photos on this page are from Bangladesh, but the people in them are not members or students of the Academy.</span> <span data-nt>Wikimedia Commons: Yahya (<a href=\"https://commons.wikimedia.org/wiki/File:Particapants_at_the_BRUR_Wikipedia_workshop_81.jpg\">1</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Particapants_at_the_BRUR_Wikipedia_workshop_47.jpg\">2</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Particapants_at_the_BRUR_Wikipedia_workshop_24.jpg\">3</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Particapants_at_the_BRUR_Wikipedia_workshop_14.jpg\">4</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Particapants_at_the_BRUR_Wikipedia_workshop_08.jpg\">5</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Particapants_at_the_BRUR_Wikipedia_workshop_57.jpg\">6</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Particapants_at_the_BRUR_Wikipedia_workshop_12.jpg\">7</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Particapants_at_the_BRUR_Wikipedia_workshop_09.jpg\">8</a>), <a href=\"https://commons.wikimedia.org/wiki/File:Urban_man_leaving_his_house_due_to_flash_flood_Sylhet,_Bangladesh.jpg\">Nayeemibnmatiur</a>, <a href=\"https://commons.wikimedia.org/wiki/File:US-Bangla_Airlines_Aircraft_at_Domestic_Terminal_of_Airport_Dhaka.jpg\">Cayambe</a>, <a href=\"https://commons.wikimedia.org/wiki/File:GB_Library.jpg\">Mahtabur Rahman Sobuj</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</span> <span>The photos were cropped.</span></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->"
+ },
+ "blog": {
+  "title": "Blog",
+  "slug": "blog",
+  "description": "Thoughts, critiques and news from researchers in Bangladesh and abroad.",
+  "topics": {
+   "research-methodology": [
+    "Research methodology",
+    "Qualitative, quantitative and mixed methods, and how to use them well."
+   ],
+   "research-design": [
+    "Research design",
+    "From a question to a plan: samples, measures and models."
+   ],
+   "research-integrity": [
+    "Research integrity",
+    "Ethics, honest data, plagiarism, authorship and retractions."
+   ],
+   "trends-in-research": [
+    "Trends in research",
+    "New topics, methods and debates in your field."
+   ],
+   "researchers": [
+    "Researchers",
+    "The people behind the papers: their work, careers and advice."
+   ],
+   "journals": [
+    "Journals",
+    "Choosing a journal, peer review and predatory journals."
+   ],
+   "indexes": [
+    "Indexes and rankings",
+    "Scopus, Web of Science, ABDC, ABS and what they mean."
+   ],
+   "academic-writing": [
+    "Academic writing",
+    "Titles, abstracts, literature reviews and replies to reviewers."
+   ],
+   "data-and-software": [
+    "Data and software",
+    "Collecting, cleaning and analysing data with the right tools."
+   ],
+   "ai-in-research": [
+    "AI in research",
+    "Useful, risky and fair ways to use artificial intelligence."
+   ],
+   "funding": [
+    "Funding and scholarships",
+    "Grants, scholarships and travel support, and how to apply."
+   ],
+   "phd-and-careers": [
+    "PhD life and careers",
+    "Supervision, time, pressure, and work after the degree."
+   ],
+   "opinion": [
+    "Opinion",
+    "A personal view on research, universities or policy."
+   ],
+   "critique": [
+    "Critique",
+    "A careful answer to a published study, with reasons and sources."
+   ],
+   "news": [
+    "News",
+    "Events, calls for papers and announcements."
+   ]
+  },
+  "body": "<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"sections\", \"className\": \"sec flat\"} -->\n<section id=\"sections\" class=\"wp-block-group sec flat\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sections of the blog</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"hint\"} -->\n<p class=\"hint\">Open a section to read it, or write for it yourself.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_sections]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"anchor\": \"write\", \"className\": \"sec bg-t bws\"} -->\n<section id=\"write\" class=\"wp-block-group sec bg-t bws\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Write for our blog</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Are you a researcher, teacher, student or critic? Share your view with other researchers. You do not have to be a member of the Academy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list {\"ordered\": true, \"className\": \"how\"} -->\n<ol class=\"wp-block-list how\"><!-- wp:list-item -->\n<li><b>Send your idea</b>A title and a few lines are enough to start.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li><b>We read it</b>We reply by email and suggest changes if they help the reader.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li><b>It goes online</b>You see the final text first. Your name, position and photo stand beside it.</li>\n<!-- /wp:list-item --></ol>\n<!-- /wp:list -->\n\n<!-- wp:shortcode -->\n[rc_write]\n<!-- /wp:shortcode -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Before you write</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"className\": \"spc\"} -->\n<ul class=\"wp-block-list spc\"><!-- wp:list-item -->\n<li>Write about research, higher education, or policy in your field.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Criticise the work, not the person. Give your reasons and your sources.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Tell us if you have a link to the people, paper or product you write about.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Send your own text that is not published elsewhere.</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Every post shows the name of its writer. The views are the writer’s own.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->",
+  "posts": [
+   {
+    "slug": "our-work-with-hstu",
+    "topic": "news",
+    "title": "Our work with Hajee Mohammad Danesh Science and Technology University",
+    "body": "<!-- wp:paragraph -->\n<p>Bangladesh Academy for Research and Development signed a memorandum of understanding with the Department of Management for research training and supervision of MBA students.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">About the university</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>HSTU is a public university, established in 1999 as the first science and technology university in northern Bangladesh. Its Department of Management wants MBA students to leave with strong research skills, and that is what our training is built for.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What we did together</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>In early 2024 we trained the department's MBA thesis students in our Batch 6, a two-month online course in research design, PLS-SEM and fsQCA. We also worked with students on their master's theses and developed that work for journal publication.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{research}}#hstu\"><b>About this partnership</b></a></p>\n<!-- /wp:paragraph -->",
+    "excerpt": "Bangladesh Academy for Research and Development signed a memorandum of understanding with the Department of Management for research training and supervision of MBA students."
+   },
+   {
+    "slug": "pls-sem-fsqca-nca",
+    "topic": "research-methodology",
+    "title": "PLS-SEM, fsQCA and NCA: three methods, three questions",
+    "body": "<!-- wp:paragraph -->\n<p>Our training covers three methods that often appear together in one paper. They do not compete. Each one asks a different question about the data.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">PLS-SEM: how strong is the relationship?</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>PLS-SEM estimates the paths between ideas that cannot be measured directly, such as leadership or trust. It shows the average effect of each path across the whole sample.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">fsQCA: which combinations lead to the result?</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>fsQCA looks at whole cases, such as firms or people. It shows that different combinations of conditions can lead to the same result. A condition may matter in one combination and not in another.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">NCA: what must be in place?</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>NCA looks for conditions that the result cannot do without. Having such a condition does not guarantee the result, but without it the result does not happen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">How to choose</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Start with your research question, not with the software. For average effects, use PLS-SEM. For combinations, use fsQCA. For conditions that must be there, use NCA. Combine them only when you have more than one question.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{training}}\"><b>See the programme</b></a></p>\n<!-- /wp:paragraph -->",
+    "excerpt": "Our training covers three methods that often appear together in one paper. They do not compete. Each one asks a different question about the data."
+   },
+   {
+    "slug": "what-journal-labels-mean",
+    "topic": "indexes",
+    "title": "Scopus, Web of Science, ABDC and ABS: what the labels mean",
+    "body": "<!-- wp:paragraph -->\n<p>Under each paper on our Publications page you see small labels. They describe the journal, not the paper. Here is what they tell you.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Scopus quartile</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Scopus is a database of journals run by Elsevier. A quartile compares a journal with others in the same subject, and Q1 is the top quarter. A journal can be Q1 in one subject and Q2 in another. We use the quartiles of SCImago, which are based on Scopus data.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Web of Science and the impact factor</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Web of Science is a database run by Clarivate. SCIE covers the sciences, SSCI the social sciences, and ESCI newer or smaller journals. The impact factor (IF) shows how often, on average, papers of the last two years were cited in one year.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">ABS/AJG and ABDC</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>These two guides rank journals in business and management. The Academic Journal Guide (AJG, also called ABS) comes from the United Kingdom and goes from 1 to 4*. The ABDC list comes from Australia and goes from C to A*.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">How to use the labels</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Labels help you make a first list of journals. They do not show whether a paper is good, or whether a journal suits your study. Read some recent papers in the journal before you submit, and check the label at its source, because rankings change.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"{{publications}}\"><b>See all publications</b></a></p>\n<!-- /wp:paragraph -->",
+    "excerpt": "Under each paper on our Publications page you see small labels. They describe the journal, not the paper. Here is what they tell you."
+   }
+  ]
+ },
+ "gone": [
+  "10.31181/dma412026195",
+  "10.1002/tie.70095",
+  "10.28991/esj-2026-010-06-07",
+  "10.1177/21582440241248325",
+  "10.1007/s43621-026-02611-4",
+  "10.28991/esj-2025-09-03-023",
+  "10.1007/s42413-025-00236-5",
+  "10.1002/sd.70627",
+  "10.1007/s43621-026-03796-4",
+  "10.1016/j.jclepro.2025.145185",
+  "10.1016/j.indic.2026.101634",
+  "10.1002/sd.71276",
+  "10.1002/bse.4277",
+  "10.22495/cgobrv8i2p10",
+  "10.1080/15332845.2025.2531598",
+  "10.1002/bse.71686",
+  "10.1007/s42413-025-00241-8",
+  "10.1016/j.jenvman.2024.123109",
+  "10.1002/sd.71220",
+  "10.1016/j.sftr.2026.102025",
+  "10.15678/eber.2025.130411",
+  "10.1016/j.clscn.2025.100257",
+  "10.1108/ijmpb-09-2025-0376",
+  "10.28991/esj-2025-09-05-01",
+  "10.1186/s43093-025-00433-w",
+  "10.1007/s10098-026-03613-6",
+  "https://www.dmame-journal.org/index.php/dmame/article/view/1803",
+  "10.1108/ijlm-12-2024-0783",
+  "10.1007/s40171-025-00471-x",
+  "10.1016/j.sftr.2025.100727",
+  "10.1016/j.trpro.2024.09.012",
+  "10.1016/j.actpsy.2025.105701",
+  "10.36923/jicc.v26i1.1328",
+  "10.1016/j.joitmc.2024.100353",
+  "10.1007/s43621-025-00959-7",
+  "10.1007/s43621-024-00569-9",
+  "10.1007/s43621-026-04081-0",
+  "10.1016/j.digbus.2025.100133",
+  "10.1177/21582440231197495",
+  "10.1186/s12889-025-25851-x"
+ ],
+ "swap": [
+  [
+   "Published in ABS/AJG 3, ABDC A and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, Journal of Environmental Management, Global Journal of Flexible Systems Management, International Journal of Logistics Management, Sustainable Development and Journal of Cleaner Production.",
+   "Published in ABS/AJG 3, ABDC A and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, Global Journal of Flexible Systems Management, Sustainable Futures and Sustainable Development."
+  ],
+  [
+   "Published in ABS 3, ABDC A and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, Energy Policy, Energy, Sustainable Development and Journal of Cleaner Production.",
+   "Published in ABS 3, ABDC A and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, International Journal of Energy Research and Sustainable Development."
+  ],
+  [
+   "Published in ABS/AJG, ABDC and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, Global Journal of Flexible Systems Management, International Journal of Logistics Management, Acta Psychologica, International Review of Economics and Finance, Sustainable Development and Journal of Cleaner Production.",
+   "Published in ABS/AJG, ABDC and SSCI/SCIE-indexed journals, including Business Strategy and the Environment, Global Journal of Flexible Systems Management, International Review of Economics and Finance and Sustainable Development."
+  ],
+  [
+   "In journals from publishers such as Wiley, Elsevier, Springer Nature, Taylor & Francis, Emerald and Sage. The Publications page lists them by subject.",
+   "In journals from publishers such as Wiley, Elsevier, Springer Nature and Taylor & Francis. The Publications page lists them by subject."
+  ],
+  [
+   "His papers appear in journals rated up to 3 in the ABS/AJG guide and A in the ABDC list, and in journals indexed in SSCI and SCIE. They cover green human resource management, the circular economy, environmental sustainability, energy and supply chains. He also wrote a chapter in Tourism Marketing in Bangladesh (Routledge, 2020).",
+   "His papers appear in journals rated up to 3 in the ABS/AJG guide and A in the ABDC list, and in journals indexed in SSCI and SCIE. They cover the circular economy, environmental sustainability, energy, green innovation and supply chains."
+  ],
+  [
+   "His papers appear in journals rated up to 3 in the ABS/AJG guide and A in the ABDC list, and in journals indexed in SSCI and SCIE. They cover supply chain resilience, the circular economy, green innovation and renewable energy, with methods such as PLS-SEM, fsQCA and panel data analysis.",
+   "His papers appear in journals rated up to 3 in the ABS/AJG guide and A in the ABDC list, and in journals indexed in SSCI and SCIE. They cover organizational resilience, the circular economy, green innovation and renewable energy, with methods such as PLS-SEM, fsQCA and panel data analysis."
+  ],
+  [
+   "Her papers cover green human resource management, the circular economy, sustainability practices in SMEs, women's entrepreneurship and employee performance, with methods such as PLS-SEM, fsQCA and NCA. They appear in journals of Elsevier, Springer Nature and Wiley, among others.",
+   "Her papers cover sustainable green practices in manufacturing, green digital technology in SMEs, artificial intelligence and sustainability, and the work and health of employees. They appear in journals of Elsevier, Springer Nature and Wiley, among others."
+  ],
+  [
+   "Papers from our team",
+   "Papers affiliated with the Academy in Scopus"
+  ],
+  [
+   "Paper details come from Crossref.",
+   "Paper details come from Crossref, OpenAlex and the journals."
+  ],
+  [
+   "Business Strategy and the Environment; Global Journal of Flexible Systems Management; International Review of Economics & Finance; The International Journal of Logistics Management; Acta Psychologica; Thunderbird International Business Review; Journal of Cleaner Production; Sustainable Development",
+   "Business Strategy and the Environment; Global Journal of Flexible Systems Management; International Review of Economics & Finance; Sustainable Development; International Journal of Energy Research; Sustainable Futures; Resources, Conservation & Recycling Advances; Green Technologies and Sustainability"
+  ],
+  [
+   "Journal of Innovation & Knowledge; Journal of Cleaner Production; Sustainable Futures; Cleaner Logistics and Supply Chain; Journal of Open Innovation: Technology, Market, and Complexity; Discover Sustainability; Discover Psychology; Future Business Journal",
+   "Journal of Innovation & Knowledge; Sustainable Futures; Cleaner Logistics and Supply Chain; Discover Psychology; Emerging Science Journal; Sexuality, Gender & Policy"
+  ],
+  [
+   "Business Strategy and the Environment; Global Journal of Flexible Systems Management; The International Journal of Logistics Management; Journal of Innovation & Knowledge; Journal of Cleaner Production; Sustainable Development; Journal of Environmental Management; International Journal of Energy Research",
+   "Business Strategy and the Environment; Global Journal of Flexible Systems Management; Journal of Innovation & Knowledge; Sustainable Development; International Journal of Energy Research; Sustainable Futures; Green Technologies and Sustainability; Circular Economy and Sustainability"
+  ],
+  [
+   "<!-- wp:list-item -->\n<li>Paper in the Academy of Management Proceedings, 2025</li>\n<!-- /wp:list-item -->\n\n",
+   ""
+  ]
+ ],
+ "hero": [
+  "Bangladesh Academy for Research and Development trains researchers and works with universities, research centers, and national and international organizations. From Dhaka and Budapest, we teach research methods, carry out joint studies and publish in peer-reviewed journals.",
+  "<!-- wp:paragraph {\"className\": \"lead\"} -->\n<p class=\"lead\">Bangladesh Academy for Research and Development trains researchers, builds research awareness, manages research projects from idea to publication and supports young researchers. We work from Dhaka and Budapest with universities and organizations at home and abroad.</p>\n<!-- /wp:paragraph -->",
+  "Bangladesh Academy for Research and Development trains researchers, builds research awareness, manages research projects from idea to publication and supports young researchers. We work from Dhaka and Budapest with universities and organizations at home and abroad."
+ ],
+ "aboutsub": {
+  "pages": {
+   "story": {
+    "title": "Our Story",
+    "slug": "our-story",
+    "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-p\"} -->\n<section class=\"wp-block-group pg bg-p\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Our Story</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Why the Academy exists, what it does and what it stands for.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:group {\"className\": \"sty\"} -->\n<div class=\"wp-block-group sty\"><!-- wp:group {} -->\n<div class=\"wp-block-group\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Why we started</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Mohammad Fakhrul Islam and Tania Akter founded the Academy to give researchers, university teachers and practitioners a better climate for research. The idea is simple: when good research is easier to do, universities, society and the economy all gain from it.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {} -->\n<div class=\"wp-block-group\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Where we are today</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Our research methods course is in its ninth batch. We train faculty members and thesis students, run joint studies with partner universities, and publish our results in international journals.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The Academy works from two offices, in Dhaka and in Budapest.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {} -->\n<div class=\"wp-block-group\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What we stand for</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>High standards, reached together with the research community</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Ethical research and shared responsibility</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Help for researchers who want to win and manage grants</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Investment in promising research and young researchers</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Open and clear research administration</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Work across subjects and across borders</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->",
+    "description": "Why the Academy exists, what it does and what it stands for."
+   },
+   "advisors": {
+    "title": "Honorable Advisory Board",
+    "slug": "honorable-advisory-board",
+    "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-b\"} -->\n<section class=\"wp-block-group pg bg-b\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Honorable Advisory Board</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The advisors who guide and support the Academy.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Our Honorable Advisors</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"hint\"} -->\n<p class=\"hint\">Choose a name to open the profile.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_people group=\"advisor\" profile=\"1\"]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->",
+    "description": "The advisors who guide and support the Academy."
+   },
+   "team": {
+    "title": "Our Team",
+    "slug": "our-team",
+    "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-p\"} -->\n<section class=\"wp-block-group pg bg-p\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Our Team</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The founders and members who run the Academy.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Our Founders and Team Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph {\"className\": \"hint\"} -->\n<p class=\"hint\">Choose a name to open the profile.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[rc_team]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->",
+    "description": "The founders and members who run the Academy."
+   },
+   "resource": {
+    "title": "Distinguished Resource Persons",
+    "slug": "distinguished-resource-persons",
+    "body": "<!-- wp:group {\"tagName\": \"section\", \"className\": \"pg bg-g\"} -->\n<section class=\"wp-block-group pg bg-g\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading {\"level\": 1} -->\n<h1 class=\"wp-block-heading\">Distinguished Resource Persons</h1>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The researchers and university teachers who work with the Academy.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\", \"className\": \"sec\"} -->\n<section class=\"wp-block-group sec\"><!-- wp:group {\"className\": \"in\"} -->\n<div class=\"wp-block-group in\"><!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Our Distinguished Resource Persons</h2>\n<!-- /wp:heading -->\n\n<!-- wp:shortcode -->\n[rc_people group=\"resource\"]\n<!-- /wp:shortcode --></div>\n<!-- /wp:group --></section>\n<!-- /wp:group -->",
+    "description": "The researchers and university teachers who work with the Academy."
+   }
+  },
+  "people": [
+   {
+    "name": "Prof. Dr. Mayeen Uddin Khandaker",
+    "role": "Professor, Faculty of Engineering and Technology, Sunway University, Malaysia",
+    "file": "resource/mayeen-uddin-khandaker.jpg",
+    "group": "advisor",
+    "overview": "Professor of Applied Physics and Radiation Technologies, with more than 565 research papers indexed in Web of Science or Scopus.",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He holds a PhD from Korea, and an MSc and a BSc from the University of Chittagong, where he came first in the first class in both.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">International work</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He has worked with the University of Malaya, the International Atomic Energy Agency in Austria, American International University-Bangladesh and the Korea Atomic Energy Research Institute. Since 2012 he has been a visiting scientist at RIKEN and the National Institute of Radiological Sciences in Japan.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Editing and recognition</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Associate Editor of Radiation Physics and Chemistry, handling editor of Physics Open and editor of Scientific Reports</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Expatriate fellow of the Bangladesh Academy of Sciences</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Listed among the top 2% of highly cited researchers by Stanford University and Elsevier in 2020, 2021 and 2022</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Excellence in Research 2022 (Commendation), Sunway University</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "name": "Dr. József Poór",
+    "role": "Professor Emeritus, Hungarian University of Agriculture and Life Sciences (MATE), Hungary",
+    "file": "resource/jozsef-poor.jpg",
+    "group": "advisor",
+    "overview": "Professor Emeritus who has taught management in Hungary, across Europe and in the United States.",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Academic career</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He is Professor Emeritus at MATE and at Selye János University in Slovakia, and president of HSZOSZ. He teaches international management, human resource management and management consulting.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">International work</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He was a guest teacher for thirteen semesters at business faculties in the United States, including Honolulu, Louisville, Richmond and Cleveland. In Europe he has taught in Bergen, Brno, Frankfurt, Graz, Istanbul, Lyon, Prague, Riga and other cities.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Consulting and publications</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For nearly two decades he was managing director and senior consultant at three international firms: Hay Group, Mercer and Diebold. He has more than 750 publications in Hungarian, English, German, Romanian and Slovak.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "name": "Dr. Zoltán Lakner",
+    "role": "Professor, Hungarian University of Agriculture and Life Sciences (MATE), Hungary",
+    "file": "resource/zoltan-lakner.jpg",
+    "group": "advisor",
+    "overview": "Professor of economics who works on econometrics, operations research and artificial intelligence in decision-making.",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Academic career</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He began in 1986 at the University of Horticulture and Food Industry and became associate professor there in 1991. He later worked at Szent István University and Corvinus University of Budapest, and has been at MATE since 2021.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He trained as a preservation engineer, a business economics engineer and an innovation manager, and is a chartered accountant. He earned his university doctorate in 1985 and his habilitation in agricultural sciences in 2009.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Teaching and awards</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>His courses cover food industry management and economics, research methodology, R programming and artificial intelligence.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Member and chairman of the Agricultural Economics Committee of the Hungarian Academy of Sciences</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Pro Alimentis Hungariae, Ministry of Agriculture, 2018</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "name": "Professor Dr. László Vasa",
+    "role": "Head of the Doctoral School of Regional Sciences and Business Administration, Széchenyi István University, Hungary",
+    "file": "resource/laszlo-vasa.jpg",
+    "group": "advisor",
+    "overview": "Professor who works on resource economics, international studies and sustainability.",
+    "body": "<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Academic career</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He has worked at Széchenyi István University since 2018, in the Department of International and Applied Economics, and has led its Doctoral School of Regional Sciences and Business Administration since 2025.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Affiliations</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Chief Advisor and Director General of International Affairs, National University of Public Service (Ludovika), Budapest, Hungary, since 2024</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Professor, Sumy State University, Ukraine (Department of Economics, Entrepreneurship and Business Administration)</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Chief Researcher, Vytautas Magnus University, Lithuania, since 2024</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Visiting Professor, Al-Farabi Kazakh National University, Almaty, Kazakhstan</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Member, Strategic Advisory Board, Guru Nanak Dev University, India, since 2025</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Education</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>He studied at Szent István University, where he earned an MSc in agricultural economics and an MA in German-Hungarian translation in 2000, a PhD in management and business administration in 2005 and his habilitation in 2011.</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\": \"section\"} -->\n<section class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\">Editing and recognition</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Editor in charge of Külügyi Szemle, and editorial board member of the Journal of International Food &amp; Agribusiness Marketing, Economics and Sociology, and Actual Problems of Economics</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Diploma of Merit, National Institute for Economic Research, Moldova, 2018</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Anniversary Medal, Karaganda State University, Kazakhstan, 2012</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></section>\n<!-- /wp:group -->"
+   },
+   {
+    "name": "Dr. Abdullah Al Masud",
+    "role": "Professor in Management, University of Barishal, Bangladesh",
+    "file": "board/abdullah-al-masud.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Md. Nazmus Sakib",
+    "role": "Assistant Professor, Department of Management, University of Dhaka, Bangladesh",
+    "file": "resource/nazmus-sakib.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Mohammod Abul Kashem",
+    "role": "Professor, Department of Computer Science and Engineering, Dhaka University of Engineering & Technology (DUET), Bangladesh",
+    "file": "resource/mohammod-abul-kashem.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. B M Hasanul Banna",
+    "role": "Senior Lecturer, Business School, Manchester Metropolitan University (MMU), United Kingdom",
+    "file": "resource/b-m-hasanul-banna.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Md. Mostafizur Rahman",
+    "role": "PhD Candidate, The University of Queensland, Australia",
+    "file": "resource/mostafizur-rahman.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Md. Shamim Talukder",
+    "role": "Assistant Professor, North South University, Bangladesh",
+    "file": "resource/shamim-talukder.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Md. Mizanur Rahman",
+    "role": "Assistant Professor, BRAC Business School, BRAC University, Bangladesh",
+    "file": "resource/mizanur-rahman.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Deni Pandu Nugraha",
+    "role": "Assistant Professor, State Islamic University (UIN) Syarif Hidayatullah Jakarta, Indonesia",
+    "file": "resource/deni-pandu-nugraha.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Md. Jahangir Alam",
+    "role": "Associate Professor, Jatiya Kabi Kazi Nazrul Islam University, Bangladesh",
+    "file": "board/md-jahangir-alam.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Md Billal Hossain",
+    "role": "Senior Lecturer, Westminster International University in Tashkent (WIUT), Uzbekistan",
+    "file": "resource/billal-hossain.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Syed Monirul Hossain",
+    "role": "Lecturer, Sunway University, Malaysia",
+    "file": "resource/syed-monirul-hossain.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Mohammad Masudur Rahman",
+    "role": "Assistant Professor, Department of Business Administration, East West University, Bangladesh",
+    "file": "resource/masudur-rahman.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Md. Salman Sohel",
+    "role": "Assistant Professor and Head, Development Studies, Daffodil International University, Bangladesh",
+    "file": "board/md-salman-sohel.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Md. Kausar Alam",
+    "role": "Associate Professor, BRAC Business School, BRAC University, Bangladesh",
+    "file": "board/md-kausar-alam.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Mohammad Moinul Islam Murad",
+    "role": "Visiting Assistant Professor, The University of Texas at Arlington, United States",
+    "file": "resource/moinul-islam-murad.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Muhammad Ruhul Amin",
+    "role": "PhD Candidate, Texas A&M International University, United States",
+    "file": "resource/ruhul-amin.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Farid Hossain Talukder",
+    "role": "Assistant Professor, McNeese State University, United States",
+    "file": "resource/farid-hossain-talukder.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Fayez Ahmad",
+    "role": "Assistant Professor, Appalachian State University, United States",
+    "file": "resource/fayez-ahmad.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Rabiul Basher Rubel",
+    "role": "Professor, BRAC Business School, BRAC University, Bangladesh",
+    "file": "resource/rabiul-basher-rubel.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   },
+   {
+    "name": "Dr. Mohammad Imtiaz Hossain",
+    "role": "Lecturer, Department of Management, Sunway Business School, Sunway University, Malaysia",
+    "file": "resource/imtiaz-hossain.jpg",
+    "group": "resource",
+    "overview": "",
+    "body": ""
+   }
+  ],
+  "links": "<!-- wp:group {\"className\": \"abl\"} -->\n<div class=\"wp-block-group abl\"><!-- wp:group {} -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\"><a href=\"{{story}}\">Our Story</a></h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Why the Academy exists, what it does and what it stands for.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {} -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\"><a href=\"{{advisors}}\">Honorable Advisory Board</a></h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The advisors who guide and support the Academy.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {} -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\"><a href=\"{{team}}\">Our Team</a></h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The founders and members who run the Academy.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {} -->\n<div class=\"wp-block-group\"><!-- wp:heading {\"level\": 3} -->\n<h3 class=\"wp-block-heading\"><a href=\"{{resource}}\">Distinguished Resource Persons</a></h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The researchers and university teachers who work with the Academy.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group --></div>\n<!-- /wp:group -->"
+ }
+}
