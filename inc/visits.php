@@ -26,7 +26,7 @@ function rc_visit_tables() {
 add_action(
 	'init',
 	function () {
-		if ( '2' === get_option( 'rc_visits_db' ) ) {
+		if ( '3' === get_option( 'rc_visits_db' ) ) {
 			return;
 		}
 		global $wpdb;
@@ -34,9 +34,9 @@ add_action(
 		$c                 = $wpdb->get_charset_collate();
 		require_once ABSPATH . 'wp-admin/includes/upgrade.php';
 		dbDelta( "CREATE TABLE $d (\n  day date NOT NULL,\n  n int unsigned NOT NULL DEFAULT 0,\n  PRIMARY KEY  (day)\n) $c;" );
-		dbDelta( "CREATE TABLE $v (\n  code char(32) NOT NULL,\n  day date NOT NULL,\n  seen int unsigned NOT NULL DEFAULT 0,\n  PRIMARY KEY  (code),\n  KEY seen (seen)\n) $c;" );
+		dbDelta( "CREATE TABLE $v (\n  code char(32) NOT NULL,\n  day date NOT NULL,\n  seen int unsigned NOT NULL DEFAULT 0,\n  land tinyint unsigned NOT NULL DEFAULT 0,\n  PRIMARY KEY  (code),\n  KEY seen (seen)\n) $c;" );
 		dbDelta( "CREATE TABLE $l (\n  land char(2) NOT NULL,\n  n int unsigned NOT NULL DEFAULT 0,\n  PRIMARY KEY  (land)\n) $c;" );
-		update_option( 'rc_visits_db', '2' );
+		update_option( 'rc_visits_db', '3' );
 		add_option( 'rc_visits_land_since', wp_date( 'Y-m-d' ), '', false );
 		add_option( 'rc_visits_since', wp_date( 'Y-m-d' ), '', false );
 	}
@@ -138,14 +138,27 @@ function rc_visit_lands() {
 }
 
 /**
+ * Adds one visitor to the country of this request.
+ *
+ * @param string $zone Time zone of the browser.
+ */
+function rc_visit_land_add( $zone ) {
+	global $wpdb;
+	$land = rc_visit_land( $zone );
+	if ( $land ) {
+		$wpdb->query( $wpdb->prepare( 'INSERT INTO ' . rc_visit_tables()[2] . ' (land,n) VALUES (%s,1) ON DUPLICATE KEY UPDATE n=n+1', $land ) );
+	}
+}
+
+/**
  * Counts the visitor of this request once a day and notes that he or she is online.
  *
  * @param string $zone Time zone of the browser.
  */
 function rc_visit_count( $zone ) {
 	global $wpdb;
-	list( $d, $v, $l ) = rc_visit_tables();
-	$s                 = function ( $k ) {
+	list( $d, $v ) = rc_visit_tables();
+	$s             = function ( $k ) {
 		return isset( $_SERVER[ $k ] ) ? substr( sanitize_text_field( wp_unslash( $_SERVER[ $k ] ) ), 0, 400 ) : '';
 	};
 	$ua            = $s( 'HTTP_USER_AGENT' );
@@ -165,17 +178,18 @@ function rc_visit_count( $zone ) {
 	// Behind a proxy the first address is the same for everyone, so the address it passes on belongs to the code too.
 	$code = substr( hash_hmac( 'sha256', $s( 'REMOTE_ADDR' ) . '|' . $s( 'HTTP_CF_CONNECTING_IP' ) . '|' . $s( 'HTTP_X_FORWARDED_FOR' ) . '|' . $ua, $key['key'] ), 0, 32 );
 	if ( $wpdb->query( $wpdb->prepare( "UPDATE $v SET seen=%d WHERE code=%s", time(), $code ) ) || $wpdb->get_var( $wpdb->prepare( "SELECT 1 FROM $v WHERE code=%s", $code ) ) ) {
+		// Someone counted today before the countries were noted: the country is added now, once.
+		if ( $wpdb->query( $wpdb->prepare( "UPDATE $v SET land=1 WHERE code=%s AND land=0", $code ) ) ) {
+			rc_visit_land_add( $zone );
+		}
 		return;
 	}
 	if ( (int) $wpdb->get_var( "SELECT COUNT(*) FROM $v" ) >= 100000 ) { // Someone is flooding the counter.
 		return;
 	}
-	if ( $wpdb->query( $wpdb->prepare( "INSERT IGNORE INTO $v (code,day,seen) VALUES (%s,%s,%d)", $code, $day, time() ) ) ) {
+	if ( $wpdb->query( $wpdb->prepare( "INSERT IGNORE INTO $v (code,day,seen,land) VALUES (%s,%s,%d,1)", $code, $day, time() ) ) ) {
 		$wpdb->query( $wpdb->prepare( "INSERT INTO $d (day,n) VALUES (%s,1) ON DUPLICATE KEY UPDATE n=n+1", $day ) );
-		$land = rc_visit_land( $zone );
-		if ( $land ) {
-			$wpdb->query( $wpdb->prepare( "INSERT INTO $l (land,n) VALUES (%s,1) ON DUPLICATE KEY UPDATE n=n+1", $land ) );
-		}
+		rc_visit_land_add( $zone );
 	}
 }
 // phpcs:enable
@@ -215,14 +229,15 @@ add_action(
  * @return string
  */
 function rc_visits() {
-	if ( '1' !== rc_set( 'visits_on' ) || '2' !== get_option( 'rc_visits_db' ) ) {
+	if ( '1' !== rc_set( 'visits_on' ) || '3' !== get_option( 'rc_visits_db' ) ) {
 		return '';
 	}
 	$o = '';
 	foreach ( rc_visit_figures() as $k => $n ) {
 		$o .= '<li class="v-' . $k . '"><b data-nt data-v="' . $k . '">' . esc_html( number_format( $n ) ) . '</b><span>' . esc_html( rc_l( 'v_' . $k ) ) . '</span></li>';
 	}
-	return '<section class="vis dark" id="visitors" data-url="' . esc_url( rest_url( 'bard-research/v1/visit' ) ) . '"' . ( current_user_can( 'edit_posts' ) ? ' data-own="1"' : '' ) . '><div class="in"><div class="vp"><div class="vn"><h2>' . esc_html( rc_l( 'v_title' ) ) . '</h2><ul>' . $o . '</ul></div><div class="vl"><h3>' . esc_html( rc_l( 'v_land' ) ) . '</h3><div data-lands>' . rc_visit_lands() . '</div><p><span>' . esc_html( rc_l( 'v_since' ) ) . '</span> <span data-nt>' . esc_html( get_option( 'rc_visits_land_since' ) ) . '</span></p></div></div></div></section>';
+	$lands = rc_visit_lands();
+	return '<section class="vis dark" id="visitors" data-url="' . esc_url( rest_url( 'bard-research/v1/visit' ) ) . '"' . ( current_user_can( 'edit_posts' ) ? ' data-own="1"' : '' ) . '><div class="in"><div class="vp"><div class="vn"><h2>' . esc_html( rc_l( 'v_title' ) ) . '</h2><ul>' . $o . '</ul></div><div class="vl"><h3>' . esc_html( rc_l( 'v_land' ) ) . '</h3><div data-lands>' . ( $lands ? $lands : '<span>' . esc_html( rc_l( 'v_none' ) ) . '</span>' ) . '</div><p><span>' . esc_html( rc_l( 'v_since' ) ) . '</span> <span data-nt>' . esc_html( get_option( 'rc_visits_land_since' ) ) . '</span></p></div></div></div></section>';
 }
 
 add_action(

@@ -1,5 +1,9 @@
 # Changelog
 
+## Bard Research 3.12.2 (31 December 2026)
+
+- The row of countries is always visible, and visitors already counted today are added to their country when they come back.
+
 ## Bard Research 3.12.1 (30 December 2026)
 
 - The visitor counter is one small block and shows the countries of the visitors with their flags in alphabetical order.

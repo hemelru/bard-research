@@ -1,5 +1,5 @@
 === Bard Research ===
-Version: 3.12.1
+Version: 3.12.2
 Requires at least: WordPress 6.4, PHP 7.4
 License: GPL-2.0-or-later (code). Fonts: SIL Open Font License (assets/fonts). Social icons: Simple Icons, CC0.
 

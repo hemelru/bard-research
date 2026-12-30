@@ -294,6 +294,7 @@ function rc_labels() {
 		'v_total'        => array( __( 'In total', 'researchcraft' ), $o ),
 		'v_since'        => array( __( 'Counting since', 'researchcraft' ), $o ),
 		'v_land'         => array( __( 'Visitors by country', 'researchcraft' ), $o ),
+		'v_none'         => array( __( 'A country is added here with each new visitor.', 'researchcraft' ), $o ),
 		'p_tba'          => array( __( 'Name to be announced', 'researchcraft' ), $a ),
 		'p_pos'          => array( __( 'Position and institution', 'researchcraft' ), $a ),
 		'net_here'       => array( __( 'Our office', 'researchcraft' ), $a ),
