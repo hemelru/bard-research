@@ -38,7 +38,9 @@ if ( $rc_head || $rc_mail || $rc_soc || $rc_offices ) :
 		<?php endif; ?>
 </div>
 	<?php endif; ?>
-	<?php foreach ( $rc_offices as $rc_o ) : ?>
+	<?php if ( $rc_offices ) : ?>
+<div class="ofs">
+		<?php foreach ( $rc_offices as $rc_o ) : ?>
 <div>
 		<?php if ( ! empty( $rc_o['name'] ) ) : ?>
 <h3><?php echo esc_html( $rc_o['name'] ); ?></h3>
@@ -50,7 +52,9 @@ if ( $rc_head || $rc_mail || $rc_soc || $rc_offices ) :
 <p data-nt><a href="<?php echo esc_url( rc_whatsapp() ); ?>" target="_blank" rel="noopener noreferrer">WhatsApp <?php echo esc_html( rc_set( 'whatsapp' ) ); ?></a></p>
 		<?php endif; ?>
 </div>
-	<?php endforeach; ?>
+		<?php endforeach; ?>
+</div>
+	<?php endif; ?>
 </div></section>
 <?php endif; ?>
 <?php echo rc_visits(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped where it is built. ?>

@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RC_VER', '3.12.0' );
+define( 'RC_VER', '3.12.1' );
 define( 'RC_FONT', 'https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Source+Sans+3:wght@400..800&family=Noto+Serif+Bengali:wght@400..700&family=Anek+Bangla:wght@400..800&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans+Arabic:wght@400..800&display=swap' );
 
 if ( ! defined( 'RCC_VER' ) ) {

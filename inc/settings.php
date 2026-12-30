@@ -293,7 +293,7 @@ function rc_labels() {
 		'v_last'         => array( __( 'Last year', 'researchcraft' ), $o ),
 		'v_total'        => array( __( 'In total', 'researchcraft' ), $o ),
 		'v_since'        => array( __( 'Counting since', 'researchcraft' ), $o ),
-		'v_note'         => array( __( 'Each visitor counts once a day. We use no cookies for this and do not store addresses.', 'researchcraft' ), $o ),
+		'v_land'         => array( __( 'Visitors by country', 'researchcraft' ), $o ),
 		'p_tba'          => array( __( 'Name to be announced', 'researchcraft' ), $a ),
 		'p_pos'          => array( __( 'Position and institution', 'researchcraft' ), $a ),
 		'net_here'       => array( __( 'Our office', 'researchcraft' ), $a ),

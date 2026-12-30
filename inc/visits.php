@@ -5,34 +5,39 @@
  * A visitor counts once a day. To tell visitors apart, the website keeps a code made from the address and the browser
  * with a random key. The key and all codes are deleted when the day is over. No cookies are used and no address is stored.
  *
+ * The country comes from Cloudflare when the website runs behind it, or else from the time zone of the browser. Only a
+ * number for each country is kept.
+ *
  * @package Bard_Research
  */
 
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Names of the two tables: visitors for each day, and the codes of today.
+ * Names of the tables: visitors for each day, the codes of today, and visitors for each country.
  *
  * @return string[]
  */
 function rc_visit_tables() {
 	global $wpdb;
-	return array( $wpdb->prefix . 'rc_visits', $wpdb->prefix . 'rc_visitors' );
+	return array( $wpdb->prefix . 'rc_visits', $wpdb->prefix . 'rc_visitors', $wpdb->prefix . 'rc_visit_lands' );
 }
 
 add_action(
 	'init',
 	function () {
-		if ( '1' === get_option( 'rc_visits_db' ) ) {
+		if ( '2' === get_option( 'rc_visits_db' ) ) {
 			return;
 		}
 		global $wpdb;
-		list( $d, $v ) = rc_visit_tables();
-		$c             = $wpdb->get_charset_collate();
+		list( $d, $v, $l ) = rc_visit_tables();
+		$c                 = $wpdb->get_charset_collate();
 		require_once ABSPATH . 'wp-admin/includes/upgrade.php';
 		dbDelta( "CREATE TABLE $d (\n  day date NOT NULL,\n  n int unsigned NOT NULL DEFAULT 0,\n  PRIMARY KEY  (day)\n) $c;" );
 		dbDelta( "CREATE TABLE $v (\n  code char(32) NOT NULL,\n  day date NOT NULL,\n  seen int unsigned NOT NULL DEFAULT 0,\n  PRIMARY KEY  (code),\n  KEY seen (seen)\n) $c;" );
-		update_option( 'rc_visits_db', '1' );
+		dbDelta( "CREATE TABLE $l (\n  land char(2) NOT NULL,\n  n int unsigned NOT NULL DEFAULT 0,\n  PRIMARY KEY  (land)\n) $c;" );
+		update_option( 'rc_visits_db', '2' );
+		add_option( 'rc_visits_land_since', wp_date( 'Y-m-d' ), '', false );
 		add_option( 'rc_visits_since', wp_date( 'Y-m-d' ), '', false );
 	}
 );
@@ -70,12 +75,77 @@ function rc_visit_figures() {
 }
 
 /**
- * Counts the visitor of this request once a day and notes that he or she is online.
+ * The country of the visitor of this request.
+ *
+ * @param string $zone Time zone of the browser.
+ * @return string Two small letters, or nothing.
  */
-function rc_visit_count() {
+function rc_visit_land( $zone ) {
+	$c = isset( $_SERVER['HTTP_CF_IPCOUNTRY'] ) ? strtolower( sanitize_text_field( wp_unslash( $_SERVER['HTTP_CF_IPCOUNTRY'] ) ) ) : '';
+	if ( ! preg_match( '/^[a-z]{2}$/', $c ) || in_array( $c, array( 'xx', 't1' ), true ) ) {
+		// Older names of zones that browsers still send.
+		$old = array(
+			'Asia/Calcutta'                  => 'in',
+			'Asia/Dacca'                     => 'bd',
+			'Asia/Katmandu'                  => 'np',
+			'Asia/Rangoon'                   => 'mm',
+			'Asia/Saigon'                    => 'vn',
+			'Europe/Kiev'                    => 'ua',
+			'America/Buenos_Aires'           => 'ar',
+			'America/Indianapolis'           => 'us',
+			'America/Louisville'             => 'us',
+			'Atlantic/Faeroe'                => 'fo',
+		);
+		$c   = isset( $old[ $zone ] ) ? $old[ $zone ] : '';
+		if ( '' === $c && in_array( $zone, timezone_identifiers_list(), true ) ) {
+			$l = ( new DateTimeZone( $zone ) )->getLocation();
+			$c = $l ? strtolower( $l['country_code'] ) : '';
+		}
+	}
+	return preg_match( '/^[a-z]{2}$/', $c ) && rc_visit_flag( $c ) ? $c : '';
+}
+
+/**
+ * Address of the flag of a country.
+ *
+ * @param string $c Two small letters.
+ * @return string
+ */
+function rc_visit_flag( $c ) {
+	foreach ( array( 'svg', 'png' ) as $e ) {
+		if ( is_readable( get_template_directory() . '/assets/map/flags/' . $c . '.' . $e ) ) {
+			return get_template_directory_uri() . '/assets/map/flags/' . $c . '.' . $e;
+		}
+	}
+	return '';
+}
+
+/**
+ * The countries of the visitors, the most first.
+ *
+ * @return string
+ */
+function rc_visit_lands() {
 	global $wpdb;
-	list( $d, $v ) = rc_visit_tables();
-	$s             = function ( $k ) {
+	$o = array();
+	foreach ( (array) $wpdb->get_results( 'SELECT land, n FROM ' . rc_visit_tables()[2] . ' ORDER BY n DESC, land' ) as $r ) {
+		$f = rc_visit_flag( $r->land );
+		if ( $f ) {
+			$o[] = '<li><img src="' . esc_url( $f ) . '" alt="" width="20" height="15" loading="lazy"><span data-nt data-cc="' . esc_attr( strtoupper( $r->land ) ) . '">' . esc_html( strtoupper( $r->land ) ) . '</span> <b data-nt>' . esc_html( number_format( $r->n ) ) . '</b></li>';
+		}
+	}
+	return $o ? '<ul>' . implode( '', $o ) . '</ul>' : '';
+}
+
+/**
+ * Counts the visitor of this request once a day and notes that he or she is online.
+ *
+ * @param string $zone Time zone of the browser.
+ */
+function rc_visit_count( $zone ) {
+	global $wpdb;
+	list( $d, $v, $l ) = rc_visit_tables();
+	$s                 = function ( $k ) {
 		return isset( $_SERVER[ $k ] ) ? substr( sanitize_text_field( wp_unslash( $_SERVER[ $k ] ) ), 0, 400 ) : '';
 	};
 	$ua            = $s( 'HTTP_USER_AGENT' );
@@ -102,6 +172,10 @@ function rc_visit_count() {
 	}
 	if ( $wpdb->query( $wpdb->prepare( "INSERT IGNORE INTO $v (code,day,seen) VALUES (%s,%s,%d)", $code, $day, time() ) ) ) {
 		$wpdb->query( $wpdb->prepare( "INSERT INTO $d (day,n) VALUES (%s,1) ON DUPLICATE KEY UPDATE n=n+1", $day ) );
+		$land = rc_visit_land( $zone );
+		if ( $land ) {
+			$wpdb->query( $wpdb->prepare( "INSERT INTO $l (land,n) VALUES (%s,1) ON DUPLICATE KEY UPDATE n=n+1", $land ) );
+		}
 	}
 }
 // phpcs:enable
@@ -115,15 +189,18 @@ add_action(
 			array(
 				'methods'             => 'POST',
 				'permission_callback' => '__return_true', // Open to every visitor: it only adds one to a counter, once a day.
-				'args'                => array( 'own' => array( 'sanitize_callback' => 'absint' ) ),
+				'args'                => array(
+					'own'  => array( 'sanitize_callback' => 'absint' ),
+					'zone' => array( 'sanitize_callback' => 'sanitize_text_field' ),
+				),
 				'callback'            => function ( $q ) {
 					if ( '1' !== rc_set( 'visits_on' ) ) {
 						return new WP_Error( 'off', 'Off', array( 'status' => 404 ) );
 					}
 					if ( ! $q['own'] ) {
-						rc_visit_count();
+						rc_visit_count( (string) $q['zone'] );
 					}
-					$r = new WP_REST_Response( rc_visit_figures() );
+					$r = new WP_REST_Response( rc_visit_figures() + array( 'lands' => rc_visit_lands() ) );
 					$r->header( 'Cache-Control', 'no-store' );
 					return $r;
 				},
@@ -138,21 +215,21 @@ add_action(
  * @return string
  */
 function rc_visits() {
-	if ( '1' !== rc_set( 'visits_on' ) || '1' !== get_option( 'rc_visits_db' ) ) {
+	if ( '1' !== rc_set( 'visits_on' ) || '2' !== get_option( 'rc_visits_db' ) ) {
 		return '';
 	}
 	$o = '';
 	foreach ( rc_visit_figures() as $k => $n ) {
 		$o .= '<li class="v-' . $k . '"><b data-nt data-v="' . $k . '">' . esc_html( number_format( $n ) ) . '</b><span>' . esc_html( rc_l( 'v_' . $k ) ) . '</span></li>';
 	}
-	return '<section class="vis dark" id="visitors" data-url="' . esc_url( rest_url( 'bard-research/v1/visit' ) ) . '"' . ( current_user_can( 'edit_posts' ) ? ' data-own="1"' : '' ) . '><div class="in"><div><h2>' . esc_html( rc_l( 'v_title' ) ) . '</h2><ul>' . $o . '</ul><p><span>' . esc_html( rc_l( 'v_since' ) ) . '</span> <span data-nt>' . esc_html( get_option( 'rc_visits_since' ) ) . '</span>. <span>' . esc_html( rc_l( 'v_note' ) ) . '</span></p></div></div></section>';
+	return '<section class="vis dark" id="visitors" data-url="' . esc_url( rest_url( 'bard-research/v1/visit' ) ) . '"' . ( current_user_can( 'edit_posts' ) ? ' data-own="1"' : '' ) . '><div class="in"><div class="vp"><div class="vn"><h2>' . esc_html( rc_l( 'v_title' ) ) . '</h2><ul>' . $o . '</ul></div><div class="vl"><h3>' . esc_html( rc_l( 'v_land' ) ) . '</h3><div data-lands>' . rc_visit_lands() . '</div><p><span>' . esc_html( rc_l( 'v_since' ) ) . '</span> <span data-nt>' . esc_html( get_option( 'rc_visits_land_since' ) ) . '</span></p></div></div></div></section>';
 }
 
 add_action(
 	'admin_init',
 	function () {
 		if ( function_exists( 'wp_add_privacy_policy_content' ) ) {
-			wp_add_privacy_policy_content( 'Bard Research', '<p>' . esc_html__( 'This website counts its visitors. To count each visitor once a day, it makes a code from the address and the browser with a random key. The key and the codes are deleted when a new day starts. The counter uses no cookies and does not store addresses.', 'researchcraft' ) . '</p>' );
+			wp_add_privacy_policy_content( 'Bard Research', '<p>' . esc_html__( 'This website counts its visitors. To count each visitor once a day, it makes a code from the address and the browser with a random key. The key and the codes are deleted when a new day starts. The website also keeps the number of visitors for each country. The counter uses no cookies and does not store addresses.', 'researchcraft' ) . '</p>' );
 		}
 	}
 );

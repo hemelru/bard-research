@@ -1,5 +1,10 @@
 # Changelog
 
+## Bard Research 3.12.1 (30 December 2026)
+
+- The visitor counter is one small block and shows the countries of the visitors with their flags in alphabetical order.
+- The two offices stand below each other at the right side of the contact part.
+
 ## Bard Research 3.12.0 (28 December 2026)
 
 - Five approved reviews: Sándor Remsei, László Vasa, Md Farid Hossain Talukder, Mayeen Uddin Khandaker and József Poór.

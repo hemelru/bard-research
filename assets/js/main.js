@@ -139,8 +139,11 @@ const STOP=new Set(nz('a an the of in on for to is are was what which who how do
 const han=q=>q.replace(/什么|如何|怎么|怎样|哪些|哪里|你们|我们|请问|[的了吗呢是]/g,' '),pair=t=>t.replace(/[\u3400-\u9fff](?: [\u3400-\u9fff])+/g,m=>{const c=m.split(' ');return c.slice(1).map((x,i)=>c[i]+'_'+x).join(' ')});
 const toks=q=>{const w=pair((nz(han(q)).trim()||nz(q).trim()).replace(/_/g,' ')).split(' ').filter(Boolean).map(x=>x.replace('_',' ')),k=w.filter(x=>!STOP.has(x));return(k.length?k:w).map(x=>{const y=/[ঀ-৿]/.test(x)?x.replace(/(গুলোর|গুলো|টির|টার|টি|টা|দের|ের|তে|র|ে)$/,''):x.replace(/s$/,'');return y.length>2?y:x})};
 /* ---- Visitor counter: counts this visit, then stays up to date while the page is in view ---- */
-const vs=$('#visitors[data-url]');
-if(vs&&vs.dataset.url){const hit=()=>{if(document.visibilityState!='visible')return;fetch(vs.dataset.url,{method:'POST',credentials:'omit',body:new URLSearchParams(vs.dataset.own?{own:1}:{})}).then(r=>r.ok?r.json():0).then(j=>{if(j)for(const b of $$('[data-v]',vs))if(Number.isFinite(j[b.dataset.v]))b.textContent=j[b.dataset.v].toLocaleString('en-US')}).catch(()=>{})};
+const vs=$('#visitors');
+/* names of the countries in the language of the page */
+const lnd=()=>{if(!vs)return;let d;try{d=new Intl.DisplayNames([document.documentElement.lang||'en'],{type:'region'})}catch(e){return}for(const e of $$('[data-cc]',vs))try{const n=d.of(e.dataset.cc);if(e.textContent!=n)e.textContent=n}catch(x){}const u=$('[data-lands] ul');if(u){const k=l=>l.querySelector('[data-cc]').textContent,g=document.documentElement.lang||'en';u.append(...[...u.children].sort((p,q)=>k(p).localeCompare(k(q),g)))}};
+if(vs){lnd();new MutationObserver(lnd).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
+if(vs&&vs.dataset.url){const hit=()=>{if(document.visibilityState!='visible')return;fetch(vs.dataset.url,{method:'POST',credentials:'omit',body:new URLSearchParams(vs.dataset.own?{own:1}:{zone:Intl.DateTimeFormat().resolvedOptions().timeZone||''})}).then(r=>r.ok?r.json():0).then(j=>{if(j)for(const b of $$('[data-v]',vs))if(Number.isFinite(j[b.dataset.v]))b.textContent=j[b.dataset.v].toLocaleString('en-US');const l=$('[data-lands]',vs);if(j&&typeof j.lands=='string'&&l.dataset.k!=j.lands){l.dataset.k=j.lands;l.innerHTML=j.lands;lnd()}}).catch(()=>{})};
  hit();setInterval(hit,6e4);document.addEventListener('visibilitychange',hit)}
 
 /* ---- Live figures from Scopus, when the website has a key ---- */
